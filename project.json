@@ -1,0 +1,231 @@
+{
+  "client": {
+    "name": "Dominican Medical Association",
+    "shortName": "DMA",
+    "slug": "dominican-medical-association",
+    "sourceUrl": "https://dmanewyork.com/",
+    "instagramUrl": "https://instagram.com/dmanewyork",
+    "facebookUrl": "https://facebook.com/dmanewyork",
+    "twitterUrl": "https://twitter.com/DmaNewyork",
+    "businessType": "health",
+    "subType": "non-profit-medical-association",
+    "founded": "April 26, 1997",
+    "tagline": "Committed to health",
+    "taglineSpanish": "Comprometidos con la salud",
+    "location": {
+      "address": "5030 Broadway Ave, Suite 656",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10034",
+      "neighborhood": "Inwood / Washington Heights",
+      "borough": "Manhattan"
+    },
+    "region": "Northern Manhattan / Tri-State",
+    "hours": "Monday–Friday, 9:00 AM – 5:00 PM",
+    "contact": {
+      "phone": "(646) 943-1502",
+      "email": "info@dmanewyork.com"
+    },
+    "mission": "Educate our community on health topics and help foreign-trained doctors establish themselves by providing tools to pass U.S. medical boards and integrating them into local medical communities.",
+    "missionSpanish": "Educar a nuestra comunidad sobre temas de salud y ayudar a médicos extranjeros a establecerse en EE.UU. proporcionándoles herramientas para los exámenes médicos y conectándolos con centros médicos locales.",
+    "shortMottoSpanish": "Médicos unidos en esfuerzos y avances para la comunidad. Desde 1997.",
+    "ein": "13-3972548",
+    "nonprofitStatus": "501(c) registered (per GuideStar)",
+    "leadership": [
+      {
+        "name": "Dr. Douglas Mendez",
+        "title": "Co-Chair, Board of Directors",
+        "affiliation": "Senior Staff Associate for Research, The Sergievsky Center & Taub Institute, Columbia University",
+        "role": "Coordinates monthly conference programming"
+      }
+    ],
+    "social": {
+      "facebookFollowers": 3531,
+      "instagramHandle": "@dominicanmedicalassociation"
+    },
+    "recentPartnerships": [
+      {
+        "date": "2025-03-26",
+        "partner": "Columbia Neurosurgery & Neurology",
+        "venue": "Hammer Building, Columbia University",
+        "title": "Surgical Management of Movement Disorders: A Multidisciplinary Approach",
+        "speakers": ["Dr. Casilda Balmaceda (Co-Chief, Functional Neurosurgery)", "Dr. Gordon Baltuch (Neurosurgery)"],
+        "topics": ["Parkinson's Disease", "Essential Tremor", "Alzheimer's"],
+        "quotes": [
+          {"speaker": "Dr. Gordon Baltuch", "text": "Gave us an opportunity to update our community physicians on the latest medical and surgical therapies."},
+          {"speaker": "Dr. Casilda Balmaceda", "text": "A kindred spirit in Dr. Baltuch regarding patient care for the Hispanic community."}
+        ]
+      }
+    ],
+    "sisterOrgs": [
+      {"name": "Dominican Medical-Dental Society of NY", "url": "https://dmdsny.com/"}
+    ],
+    "directoryListings": [
+      "ECFMG Ethnic Physician Organizations directory",
+      "eMedEvents organizer profile",
+      "GuideStar nonprofit profile (EIN 13-3972548)"
+    ],
+    "nationalPeerOrgs": [
+      "National Hispanic Medical Association (NHMA)",
+      "National Medical Association (NMA)",
+      "Latinx Physicians of California (LPOC)",
+      "Argentine-American Medical Society (AAMS)",
+      "Peruvian American Medical Society (PAMS)",
+      "United States Colombian Medical Association (USCMA)",
+      "Venezuelan American Medical Association (VAMA)",
+      "Hellenic Medical Society of NY (HMSNY)",
+      "Morgagni Medical Society of NY"
+    ]
+  },
+  "brand": {
+    "vibe": "Caribbean-Modernist Civic",
+    "vibeRationale": "Lands in white space no competitor occupies — warm + medically credible + culturally specific. Differentiates from every blue-on-white peer.",
+    "colors": {
+      "primary": {"name": "Ocean Navy", "hex": "#0B2A4A", "use": "Deep medical authority — evokes Dominican coastline at dusk"},
+      "secondary": {"name": "Caduceus Crimson", "hex": "#C8102E", "use": "Dominican-flag red, used sparingly for advocacy CTAs"},
+      "accent1": {"name": "Antillean Saffron", "hex": "#E8A04C", "use": "Caribbean golden hour — warmth, optimism, hover states + highlights (the differentiator)"},
+      "accent2": {"name": "Palm Green", "hex": "#3F7D5C", "use": "Positive states, success markers"},
+      "dark": {"name": "Inwood Midnight", "hex": "#1A1A1A", "use": "Body text, true dark backgrounds"},
+      "light": {"name": "Sand Cream", "hex": "#F5EFE3", "use": "Warm cream base — replaces sterile #FFFFFF"},
+      "surface": {"name": "Parchment", "hex": "#FAF6EE", "use": "Off-cream surface for cards"},
+      "neutral": {"name": "Marble Stone", "hex": "#E5E7EB", "use": "Borders, dividers"}
+    },
+    "typography": {
+      "display": {"family": "Fraunces", "weights": [400, 500, 600, 700, 900], "use": "Editorial hero headlines + section titles — variable serif with optical sizes"},
+      "body": {"family": "Inter", "weights": [300, 400, 500, 600, 700], "use": "Body, captions, UI"},
+      "accent": {"family": "Cormorant Garamond", "weights": [400, 500, 700], "style": "italic", "use": "Pull quotes, doctor-spotlight names, marquee italic strip"},
+      "uppercase": {"family": "Jost", "weights": [400, 500, 600], "use": "Labels, eyebrows, marquee uppercase strip"}
+    },
+    "logo": {
+      "current": "logo-dma.png on existing site (also references 'CARLOS GÓMEZ' — likely past president sponsor mark)",
+      "instructions": "Recreate as inline SVG. Caduceus + circular medallion with subtle Caribbean palm/coastline silhouette. Navy + saffron + crimson. Use fill='currentColor' for color flexibility. Place in <defs> after <body>, reference with <use href='#dma-logo'/>."
+    },
+    "antiPatterns": [
+      "NO carousel hero (NHMA, Hispanic Federation both feel dated)",
+      "NO Lorem ipsum or placeholder text in production",
+      "NO English-only despite Hispanic mission",
+      "NO cold corporate blue with no warm accent",
+      "NO sans-everything typography",
+      "NO bouncy/elastic animation easing — use easeOutExpo",
+      "NO 'Learn More' CTAs — use specific verbs"
+    ]
+  },
+  "programs": [
+    {
+      "name": "USMLE Board Prep Mentorship",
+      "nameSpanish": "Preparación para Exámenes USMLE",
+      "description": "Pairs international medical graduates (IMGs) with established physicians for one-on-one mentorship through Steps 1, 2, and 3.",
+      "audience": "Foreign-trained doctors seeking U.S. licensure"
+    },
+    {
+      "name": "Community Health Education",
+      "nameSpanish": "Educación Comunitaria de Salud",
+      "description": "Bilingual seminars and screenings on diabetes, hypertension, mental health, and preventive care across Northern Manhattan and the Bronx.",
+      "audience": "Dominican and Latino community"
+    },
+    {
+      "name": "Residency Match Network",
+      "nameSpanish": "Red de Match de Residencia",
+      "description": "Application support, mock interviews, and connections to local hospital residency programs for IMGs.",
+      "audience": "IMGs entering the residency Match"
+    },
+    {
+      "name": "Doctor Directory",
+      "nameSpanish": "Directorio de Médicos",
+      "description": "Searchable directory of Dominican physicians practicing across NYC by specialty, language, and insurance accepted.",
+      "audience": "Patients seeking culturally-aligned care"
+    },
+    {
+      "name": "Annual Gala & CME Symposium",
+      "nameSpanish": "Gala Anual y Simposio CME",
+      "description": "Yearly fundraising gala paired with continuing medical education for members.",
+      "audience": "Members, sponsors, and the broader medical community"
+    },
+    {
+      "name": "Medical Mission Trips",
+      "nameSpanish": "Misiones Médicas",
+      "description": "Annual volunteer trips to underserved regions of the Dominican Republic delivering surgical, dental, and primary care services.",
+      "audience": "Volunteer physicians and DR communities"
+    }
+  ],
+  "site": {
+    "sections": [
+      "hero-scroll-video",
+      "text-mask-reveal",
+      "marquee",
+      "about-mission",
+      "programs-stack",
+      "doctor-directory",
+      "events-news",
+      "leadership",
+      "testimonials",
+      "stats",
+      "get-involved",
+      "newsletter",
+      "contact",
+      "footer"
+    ]
+  },
+  "phase": 3,
+  "nextStep": "Phase 4: Build full HTML site with cinematic modules",
+  "selectedHero": "C-dma",
+  "hero": {
+    "concept": "The Conference Room (DMA-branded)",
+    "spanishTitle": "El Salón de Conferencias",
+    "image": "hero-C-dma.png",
+    "video": "hero-C-dma-video.mp4",
+    "framesDir": "site/assets/frames/",
+    "frameCount": 121,
+    "fps": 24,
+    "duration": 5.06,
+    "resolution": "1920x1080",
+    "engine": "Seedance 2.0 Pro · WaveSpeed",
+    "framePattern": "frame_{0001-0121}.jpg",
+    "framesSize": "20M",
+    "edits": "Columbia banner removed and replaced with DMA caduceus medallion (navy + brass-gold, EST. 1997 + DMA·NY) via Gemini photo editing, then re-animated with Seedance 2.0 1080p"
+  },
+  "heroConcepts": [
+    {
+      "letter": "A",
+      "title": "The 7AM Doctor",
+      "spanishTitle": "El Camino al Trabajo",
+      "category": "Documentary Cinema",
+      "image": "hero-A-dawn-walk.png",
+      "video": "hero-A-video.mp4",
+      "videoUrl": "https://v3b.fal.media/files/b/0a973273/0eElfslbpP32B0DhxSiPc_hero-A-dawn-walk.png",
+      "specs": "1920×1080 · 24fps · 5.06s · H.264 · 5030kbps",
+      "size": "3.0M",
+      "engine": "Seedance 2.0 Pro · WaveSpeed",
+      "geminiPrompt": "Cinematic editorial photograph, Washington Heights New York at dawn. Dominican-heritage physician walking toward camera. White coat, stethoscope, coffee cup. Bodegas, brownstones, 191st Street subway, GW Bridge in distance. Golden-hour rake light, anamorphic flare. Caribbean amber + ocean navy color grade.",
+      "motionPrompt": "Slow continuous camera dolly forward toward the doctor. Natural arm swing, gentle wind. Background pedestrians walk in soft motion. Bus passes slowly. Steam rises from coffee cup. GW Bridge stays anchored. Soft warm anamorphic lens flare sweeps across frame. No camera shake, smooth gimbal motion."
+    },
+    {
+      "letter": "B",
+      "title": "Hands in Service",
+      "spanishTitle": "Manos en Servicio",
+      "category": "Reverent Macro",
+      "image": "hero-B-hands.png",
+      "video": "hero-B-video.mp4",
+      "videoUrl": "https://v3b.fal.media/files/b/0a973274/HWab_KZfyx4k-qwxAgE0l_hero-B-hands.png",
+      "specs": "1920×1080 · 24fps · 5.06s · H.264 · 4068kbps",
+      "size": "2.5M",
+      "engine": "Seedance 2.0 Pro · WaveSpeed",
+      "geminiPrompt": "Macro photograph, intimate close-up. Younger physician hands holding elderly patient hands in healing gesture. Stethoscope blurred at edge. Deep navy bokeh. Single warm window-light from left rakes across hands. Caravaggio composition. 85mm macro, shallow depth of field.",
+      "motionPrompt": "Extremely subtle living-photograph motion. Younger doctor's hand barely tightens grip. Elder fingers slightly relax in trust. Camera holds completely still. Warm window light very subtly shifts. Dust motes float through warm rake light. Reverent contemplative pacing."
+    },
+    {
+      "letter": "C",
+      "title": "The Conference Room",
+      "spanishTitle": "El Salón de Conferencias",
+      "category": "Institutional Gravitas",
+      "image": "hero-C-conference.png",
+      "video": "hero-C-video.mp4",
+      "videoUrl": "https://v3b.fal.media/files/b/0a973274/6-3DAHF3zzO5aN9e3mVZa_hero-C-conference.png",
+      "specs": "1920×1080 · 24fps · 5.06s · H.264 · 3978kbps",
+      "size": "2.4M",
+      "engine": "Seedance 2.0 Pro · WaveSpeed",
+      "geminiPrompt": "Cinematic wide photograph, looking down a Columbia University medical lecture hall. Foreground: Dominican physician at lecture podium mid-gesture explaining a slide. Background: rows of about 20 Dominican-heritage doctors of mixed ages attentively taking notes. Stained wood paneling, brass sconces, Columbia banner blurred. Warm tungsten light.",
+      "motionPrompt": "Slow continuous camera dolly back from podium speaker, revealing more rows of attentive doctors. Speaker continues mid-gesture. Foreground audience: pen moves, one closes laptop, one turns notebook page. Brass sconce light pools remain anchored. Columbia banner stays softly blurred. Smooth dolly back, no shake, cinematic photoreal institutional pacing."
+    }
+  ]
+}

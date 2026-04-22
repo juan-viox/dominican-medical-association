@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hero Concepts — Dominican Medical Association</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0B2A4A;
+    --navy-dark: #061A2F;
+    --crimson: #C8102E;
+    --saffron: #E8A04C;
+    --palm: #3F7D5C;
+    --cream: #F5EFE3;
+    --parchment: #FAF6EE;
+    --stone: #E5E7EB;
+    --ink: #1A1A1A;
+    --muted: #6B7280;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .container { max-width: 1240px; margin: 0 auto; padding: 0 32px; }
+  h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; line-height: 1.1; letter-spacing: -0.02em; }
+
+  /* COVER */
+  .cover {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 100%);
+    color: var(--cream);
+    padding: 80px 0 96px;
+    position: relative;
+    overflow: hidden;
+  }
+  .cover::before {
+    content: '';
+    position: absolute;
+    top: -200px; right: -100px;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, var(--saffron) 0%, transparent 70%);
+    opacity: 0.18;
+    border-radius: 50%;
+  }
+  .cover-inner { position: relative; z-index: 2; }
+  .eyebrow {
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--saffron);
+    margin-bottom: 24px;
+    font-weight: 500;
+  }
+  .cover h1 {
+    font-size: clamp(40px, 5vw, 64px);
+    font-weight: 500;
+    line-height: 1.05;
+    margin-bottom: 24px;
+    max-width: 920px;
+  }
+  .cover h1 em {
+    font-style: italic;
+    color: var(--saffron);
+    font-family: 'Cormorant Garamond', serif;
+  }
+  .cover p.lede {
+    font-size: 19px;
+    max-width: 720px;
+    color: rgba(245,239,227,0.78);
+  }
+
+  /* CONCEPT CARDS */
+  section { padding: 80px 0; }
+  .concept {
+    margin-bottom: 80px;
+    background: var(--parchment);
+    border: 1px solid var(--stone);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .concept-letter {
+    position: absolute;
+    top: 24px; left: 24px;
+    font-family: 'Fraunces', serif;
+    font-size: 56px;
+    font-weight: 600;
+    color: var(--saffron);
+    line-height: 1;
+    z-index: 3;
+    text-shadow: 0 2px 16px rgba(0,0,0,0.4);
+  }
+  .concept-media {
+    position: relative;
+    aspect-ratio: 16/9;
+    background: var(--navy-dark);
+    overflow: hidden;
+  }
+  .concept-media video, .concept-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .video-fallback {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--saffron);
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-size: 11px;
+    background: rgba(11,42,74,0.85);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .video-fallback.show { opacity: 1; }
+
+  .play-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(11,42,74,0.4);
+    cursor: pointer;
+    transition: opacity 0.3s, background 0.3s;
+    z-index: 2;
+  }
+  .play-overlay:hover { background: rgba(11,42,74,0.2); }
+  .play-overlay.hidden { opacity: 0; pointer-events: none; }
+  .play-icon {
+    width: 80px; height: 80px;
+    border-radius: 50%;
+    background: var(--saffron);
+    color: var(--navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .play-overlay:hover .play-icon { transform: scale(1.1); }
+
+  .concept-body {
+    padding: 48px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+  }
+  .concept-info .label {
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    color: var(--crimson);
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  .concept-info h2 {
+    font-size: 36px;
+    color: var(--navy);
+    margin-bottom: 12px;
+  }
+  .concept-info .es-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 22px;
+    color: var(--saffron);
+    margin-bottom: 24px;
+  }
+  .concept-info p {
+    font-size: 15px;
+    color: var(--ink);
+    line-height: 1.65;
+    margin-bottom: 16px;
+  }
+  .why-it-lands {
+    background: var(--cream);
+    border-left: 3px solid var(--saffron);
+    padding: 20px 24px;
+    margin-top: 24px;
+    border-radius: 0 4px 4px 0;
+  }
+  .why-it-lands strong {
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    color: var(--crimson);
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  .why-it-lands p {
+    font-size: 14px;
+    color: var(--ink);
+    margin: 0;
+    font-style: italic;
+  }
+
+  .concept-prompts h3 {
+    font-size: 14px;
+    color: var(--navy);
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-family: 'Jost', sans-serif;
+    font-weight: 600;
+  }
+  .prompt-block {
+    background: var(--navy);
+    color: rgba(245,239,227,0.85);
+    padding: 20px;
+    border-radius: 4px;
+    font-family: 'Inter', monospace;
+    font-size: 13px;
+    line-height: 1.55;
+    margin-bottom: 20px;
+    border-left: 3px solid var(--saffron);
+  }
+  .prompt-block .badge {
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    font-size: 9px;
+    letter-spacing: 0.22em;
+    color: var(--saffron);
+    margin-bottom: 8px;
+    display: block;
+    font-weight: 600;
+    font-family: 'Jost', sans-serif;
+  }
+  .prompt-text { font-family: 'Inter', sans-serif; font-size: 13px; }
+
+  .specs-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+  }
+  .spec {
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    background: var(--cream);
+    border: 1px solid var(--stone);
+    color: var(--navy);
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-weight: 500;
+  }
+  .spec.green { border-color: var(--palm); color: var(--palm); }
+  .spec.saffron { border-color: var(--saffron); color: var(--saffron); background: rgba(232,160,76,0.08); }
+
+  /* SELECTION GUIDE */
+  .selection {
+    background: var(--navy);
+    color: var(--cream);
+    padding: 80px 0;
+  }
+  .selection h2 { color: var(--cream); font-size: 40px; margin-bottom: 16px; }
+  .selection h2 em { color: var(--saffron); font-family: 'Cormorant Garamond', serif; font-style: italic; }
+  .selection p.lede { color: rgba(245,239,227,0.75); font-size: 17px; margin-bottom: 40px; max-width: 720px; }
+  .pick-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 32px;
+  }
+  .pick-card {
+    background: rgba(245,239,227,0.05);
+    border: 1px solid rgba(245,239,227,0.15);
+    padding: 28px;
+    border-radius: 4px;
+    backdrop-filter: blur(10px);
+  }
+  .pick-card .letter {
+    font-family: 'Fraunces', serif;
+    font-size: 36px;
+    color: var(--saffron);
+    margin-bottom: 12px;
+    font-weight: 600;
+  }
+  .pick-card h4 {
+    font-family: 'Fraunces', serif;
+    font-size: 20px;
+    color: var(--cream);
+    margin-bottom: 12px;
+  }
+  .pick-card p {
+    font-size: 14px;
+    color: rgba(245,239,227,0.8);
+    line-height: 1.6;
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--navy-dark);
+    color: rgba(245,239,227,0.6);
+    padding: 32px 0;
+    text-align: center;
+    font-size: 12px;
+  }
+  footer .meta {
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 10px;
+    opacity: 0.6;
+  }
+
+  @media (max-width: 900px) {
+    .concept-body { grid-template-columns: 1fr; padding: 32px; gap: 32px; }
+    .pick-grid { grid-template-columns: 1fr; }
+    section { padding: 56px 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="cover">
+  <div class="container cover-inner">
+    <div class="eyebrow">Phase 2 Deliverable · Hero Concepts · Seedance 2.0</div>
+    <h1>Three opening shots for the <em>flagship</em> of Dominican medicine.</h1>
+    <p class="lede">Each concept generated as a 1080p Seedance 2.0 cinematic clip from a 16:9 Gemini hero still. Pick one to drive Phase 4 (full site build with scroll-driven frame engine). Open to mixing — e.g., A as opener, B as a section accent, C in the Leadership/Events block.</p>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+
+    <!-- CONCEPT A -->
+    <div class="concept">
+      <div class="concept-media">
+        <span class="concept-letter">A</span>
+        <video src="hero-A-video.mp4" poster="hero-A-dawn-walk.png" controls preload="metadata" playsinline muted loop>
+          Your browser doesn't support the video tag.
+        </video>
+        <div class="video-fallback" id="fallback-a">Video rendering · refresh to load</div>
+      </div>
+      <div class="concept-body">
+        <div class="concept-info">
+          <div class="label">Concept A · Documentary Cinema</div>
+          <h2>The 7AM Doctor</h2>
+          <div class="es-title">"El Camino al Trabajo"</div>
+          <p>A Dominican-heritage physician walks toward camera at golden hour — coming up Broadway from the 191st Street A-train, white coat, stethoscope, coffee in hand. The bodegas are open. The bus passes. The George Washington Bridge anchors the back of the frame.</p>
+          <p>Editorial documentary feel — Wong Kar-wai morning meets a Time magazine cover. The kind of quiet daily devotion every Dominican family in Washington Heights recognizes.</p>
+          <div class="why-it-lands">
+            <strong>Why it lands</strong>
+            <p>The most emotional and culturally specific opener. Doesn't feel posed. Lets viewers project themselves into the scene. Mirrors the AMHE-NY emotional brand pattern that drives their entire fundraising story.</p>
+          </div>
+        </div>
+        <div class="concept-prompts">
+          <div class="prompt-block">
+            <span class="badge">Gemini Image Prompt</span>
+            <span class="prompt-text">Cinematic editorial photograph, Washington Heights New York at dawn. Dominican-heritage physician walking toward camera. White coat, stethoscope, coffee cup. Bodegas, brownstones, 191st Street subway, GW Bridge in distance. Golden-hour rake light, anamorphic flare. Caribbean amber + ocean navy color grade. 35mm look, shallow depth of field. 16:9.</span>
+          </div>
+          <div class="prompt-block">
+            <span class="badge">Seedance Motion Prompt</span>
+            <span class="prompt-text">Slow continuous camera dolly forward toward the doctor. Natural arm swing, gentle wind moves hair and coat lapels. Background pedestrians walk in soft motion. Bus passes slowly in left background. Steam rises from coffee cup. GW Bridge stays anchored. Soft warm anamorphic lens flare sweeps across frame from camera-right. No camera shake, smooth gimbal motion, cinematic photoreal documentary feel.</span>
+          </div>
+          <div class="specs-row">
+            <span class="spec saffron">Seedance 2.0 Pro</span>
+            <span class="spec">1080p</span>
+            <span class="spec">5 seconds</span>
+            <span class="spec">16:9</span>
+            <span class="spec green">Image-to-Video</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONCEPT B -->
+    <div class="concept">
+      <div class="concept-media">
+        <span class="concept-letter">B</span>
+        <video src="hero-B-video.mp4" poster="hero-B-hands.png" controls preload="metadata" playsinline muted loop>
+          Your browser doesn't support the video tag.
+        </video>
+        <div class="video-fallback" id="fallback-b">Video rendering · refresh to load</div>
+      </div>
+      <div class="concept-body">
+        <div class="concept-info">
+          <div class="label">Concept B · Reverent Macro</div>
+          <h2>Hands in Service</h2>
+          <div class="es-title">"Manos en Servicio"</div>
+          <p>An extreme close-up: a younger physician's hands cradle the weathered hands of an elderly patient in a quiet healing gesture. A faint stethoscope tube blurred at the edge. Caravaggio-grade window light from camera-left. Almost a religious painting — the universal language of medicine.</p>
+          <p>No faces, no language — only the gesture. Reads instantly across cultures, ages, and reading levels. Powerful "doctor = hands" association.</p>
+          <div class="why-it-lands">
+            <strong>Why it lands</strong>
+            <p>The most universally legible across language and reading level. Editorial sophistication. Each video frame becomes a chapter of the brand. Especially powerful for the bilingual mission — emotion translates without copy.</p>
+          </div>
+        </div>
+        <div class="concept-prompts">
+          <div class="prompt-block">
+            <span class="badge">Gemini Image Prompt</span>
+            <span class="prompt-text">Macro photograph, intimate close-up. Younger physician hands holding elderly patient hands in healing gesture. Stethoscope blurred at edge. Deep navy bokeh background. Single warm window-light from left rakes across hands, casting saffron-gold highlights. Caravaggio composition. Photorealistic 85mm macro, shallow depth of field. 16:9.</span>
+          </div>
+          <div class="prompt-block">
+            <span class="badge">Seedance Motion Prompt</span>
+            <span class="prompt-text">Extremely subtle living-photograph motion. Younger doctor's hand barely tightens grip. Elder fingers slightly relax in trust. Camera holds completely still. Warm window light very subtly shifts as if curtain moved — light pulses gently warmer and softer. Dust motes float through warm rake light. Reverent contemplative pacing, like a Caravaggio painting come alive. Cinematic photoreal.</span>
+          </div>
+          <div class="specs-row">
+            <span class="spec saffron">Seedance 2.0 Pro</span>
+            <span class="spec">1080p</span>
+            <span class="spec">5 seconds</span>
+            <span class="spec">16:9</span>
+            <span class="spec green">Image-to-Video</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONCEPT C -->
+    <div class="concept">
+      <div class="concept-media">
+        <span class="concept-letter">C</span>
+        <video src="hero-C-video.mp4" poster="hero-C-conference.png" controls preload="metadata" playsinline muted loop>
+          Your browser doesn't support the video tag.
+        </video>
+        <div class="video-fallback" id="fallback-c">Video rendering · refresh to load</div>
+      </div>
+      <div class="concept-body">
+        <div class="concept-info">
+          <div class="label">Concept C · Institutional Gravitas</div>
+          <h2>The Conference Room</h2>
+          <div class="es-title">"El Salón de Conferencias"</div>
+          <p>A cinematic dolly back from a Dominican physician at a Columbia podium, revealing rows of attentive Dominican-heritage doctors of all ages taking notes. Stained-wood paneling, brass sconces, the Columbia banner softly blurred behind. The institutional weight of monthly conferences coordinated by Dr. Mendez since 1997.</p>
+          <p>Direct visual proof of the Columbia partnership, the CME credibility, the seriousness of the mission. Less intimate, more authoritative.</p>
+          <div class="why-it-lands">
+            <strong>Why it lands</strong>
+            <p>Frames DMA as a serious educational body, not just a community group. Showcases the real institutional partnerships (Columbia, Sergievsky, Taub) and the credentialed members. Best fit if the homepage's first job is building credibility for IMG and donor audiences.</p>
+          </div>
+        </div>
+        <div class="concept-prompts">
+          <div class="prompt-block">
+            <span class="badge">Gemini Image Prompt</span>
+            <span class="prompt-text">Cinematic wide photograph, looking down a Columbia University medical lecture hall. Foreground: Dominican physician at lecture podium mid-gesture explaining a slide. White coat. Background: rows of about 20 Dominican-heritage doctors of mixed ages attentively taking notes. Stained wood paneling, brass sconces, Columbia banner blurred. Warm tungsten light. Anamorphic widescreen, 35mm. 16:9.</span>
+          </div>
+          <div class="prompt-block">
+            <span class="badge">Seedance Motion Prompt</span>
+            <span class="prompt-text">Slow continuous camera dolly back from podium speaker, revealing more rows of attentive doctors. Speaker continues mid-gesture, hand moving naturally as he speaks into microphone. Foreground audience: pen moves, one closes laptop, one turns notebook page. Brass sconce light pools remain anchored. Columbia banner stays softly blurred. Dust particles in spotlight beam. Smooth dolly back, no shake, cinematic photoreal institutional pacing.</span>
+          </div>
+          <div class="specs-row">
+            <span class="spec saffron">Seedance 2.0 Pro</span>
+            <span class="spec">1080p</span>
+            <span class="spec">5 seconds</span>
+            <span class="spec">16:9</span>
+            <span class="spec green">Image-to-Video</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SELECTION GUIDE -->
+<section class="selection">
+  <div class="container">
+    <div class="eyebrow">Choose Your Opener</div>
+    <h2>Pick one — or mix them across the <em>page flow</em>.</h2>
+    <p class="lede">Each concept can also serve other sections. The recommended pairing per audience priority:</p>
+
+    <div class="pick-grid">
+      <div class="pick-card">
+        <div class="letter">A</div>
+        <h4>If audience #1 is the community</h4>
+        <p>Lead with the Dawn Walk. Daily devotion is the most relatable image for patients and prospective members. Use B in the About section, C in the Events/Leadership section.</p>
+      </div>
+      <div class="pick-card">
+        <div class="letter">B</div>
+        <h4>If audience #1 is donors</h4>
+        <p>Lead with Hands in Service — emotional fundraising power. Use A as a recurring chapter break, C in the Programs &amp; CME block to anchor credibility.</p>
+      </div>
+      <div class="pick-card">
+        <div class="letter">C</div>
+        <h4>If audience #1 is IMGs</h4>
+        <p>Lead with the Conference Room — proves serious CME and Columbia partnership upfront. A becomes the closing hero of the Get Involved section, B floats in the Doctor Spotlight feature.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>VioX AI · Cinematic Sites Studio · Hero Concepts for the Dominican Medical Association</p>
+    <p class="meta" style="margin-top: 8px;">Confidential — April 21, 2026 · Phase 2 Checkpoint Review · Seedance 2.0 Pro · WaveSpeed</p>
+  </div>
+</footer>
+
+<script>
+  // Click any video to play; pause others
+  document.querySelectorAll('.concept-media').forEach(media => {
+    const video = media.querySelector('video');
+    media.addEventListener('click', () => {
+      document.querySelectorAll('video').forEach(v => { if (v !== video) v.pause(); });
+      if (video.paused) {
+        video.play().catch(err => {
+          // Probably loading — show fallback
+          const fb = media.querySelector('.video-fallback');
+          if (fb) fb.classList.add('show');
+          setTimeout(() => fb && fb.classList.remove('show'), 3000);
+        });
+      } else {
+        video.pause();
+      }
+    });
+    // Hide fallback when video data loads
+    video.addEventListener('loadeddata', () => {
+      const fb = media.querySelector('.video-fallback');
+      if (fb) fb.classList.remove('show');
+    });
+    // Show fallback if video fails
+    video.addEventListener('error', () => {
+      const fb = media.querySelector('.video-fallback');
+      if (fb) { fb.textContent = 'Video still rendering — refresh in 60–120s'; fb.classList.add('show'); }
+    });
+  });
+</script>
+
+</body>
+</html>

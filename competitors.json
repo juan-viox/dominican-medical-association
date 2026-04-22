@@ -1,0 +1,289 @@
+{
+  "client": "Dominican Medical Association",
+  "clientContext": {
+    "url": "https://dmanewyork.com/",
+    "founded": 1997,
+    "location": "5030 Broadway, Suite 656, New York, NY 10034 (Inwood / Northern Manhattan)",
+    "phone": "(646) 943-1502",
+    "audience": "Dominican physicians, IMGs (International Medical Graduates), Northern Manhattan immigrant community",
+    "missionShort": "Educate community on health topics; help newly arrived foreign physicians pass U.S. boards and integrate into NYC medical community",
+    "currentSocial": "Instagram @dominicanmedicalassociation + @dmaunited (~1.2K followers); Facebook ~3.5K likes — modest digital footprint"
+  },
+  "totalCompetitors": 20,
+  "researchDate": "2026-04-21",
+  "categories": {
+    "directLocalPeers": [
+      {
+        "name": "Dominican Medical-Dental Society of NY (DMDS)",
+        "url": "https://dmdsny.com/",
+        "location": "New York, NY",
+        "description": "Sister/parallel Dominican-heritage organization combining physicians and dentists in NY metro area; overlaps significantly with DMA's audience.",
+        "standoutFeature": "Combined MD + DDS membership creates a broader Dominican healthcare professional ecosystem and bigger CME pool.",
+        "membership": "Annual dues, tier varies by physician/dentist/student (typical NYC ethnic-society range $100-$300/yr)",
+        "designScore": 4,
+        "socialPresence": "Instagram @dmd_society ~262 followers, ~66 posts — small/quiet",
+        "lessonForDma": "Cross-discipline membership (add dentists, NPs, PAs, midwives) widens the tent and the dues base."
+      },
+      {
+        "name": "Hispanic Federation",
+        "url": "https://www.hispanicfederation.org/",
+        "location": "55 Exchange Place, NYC (national reach, 840+ member orgs)",
+        "description": "Premier Latino nonprofit membership organization in the U.S., founded 1990. Funder, advocate, and convener for Latino orgs (DMA-style nonprofits are exactly their constituency).",
+        "standoutFeature": "Las Americas Conference Center plus a polished bilingual brand that has become the default Latino-nonprofit voice in NY media.",
+        "membership": "Member organizations apply (no individual dues); HF redistributes grants",
+        "designScore": 8,
+        "socialPresence": "Instagram ~80K followers; strong press presence",
+        "lessonForDma": "Bilingual ES/EN site architecture done at a national-brand level — every page mirror-translated, never an afterthought."
+      },
+      {
+        "name": "Korean American Physicians Association of NY (KAMPANY)",
+        "url": "https://www.kampany.org/",
+        "location": "Greater NY area",
+        "description": "Networking + CME body for 1.5- and 2nd-generation Korean-American physicians in NYC; closest structural analog to DMA in another ethnic community.",
+        "standoutFeature": "Dedicated scholarship program for promising young Korean-American medical scholars — turns the org into a pipeline, not just a club.",
+        "membership": "Tiered annual dues (Active/Resident/Student/Sponsor) — typical $150-$500/yr range",
+        "designScore": 6,
+        "socialPresence": "Modest (mostly LinkedIn + event photos)",
+        "lessonForDma": "Named scholarship program with clear dollar amount + recipient stories converts community pride into recurring giving."
+      },
+      {
+        "name": "American Association of Physicians of Indian Origin – Queens & Long Island (AAPI-QLI)",
+        "url": "https://aapiqli.org/",
+        "location": "10 Hancock Ct, South Setauket, NY 11720 (Queens + LI)",
+        "description": "Local chapter of national AAPI; represents physicians of Indian origin in Queens/LI — directly comparable in scale and immigrant-physician focus to DMA.",
+        "standoutFeature": "22+ year run of an Annual Gala that has become the social event of the year for the community — a single hero event drives the brand.",
+        "membership": "Annual dues ~$200 active physician (varies)",
+        "designScore": 5,
+        "socialPresence": "LinkedIn + ethnic press coverage strong; Instagram thin",
+        "lessonForDma": "Anchor the year around one signature gala/symposium with branded honoree categories — easier to fundraise and to tell a story."
+      },
+      {
+        "name": "Chinese American Medical Society (CAMS)",
+        "url": "https://camsociety.org/",
+        "location": "11 East Broadway, Suite 4C, New York, NY 10038 (Chinatown)",
+        "description": "1,300+ member national society headquartered in NYC, with regional chapters in Boston/Albany. Strong CME, scientific conference, and student fellowship pipeline.",
+        "standoutFeature": "CAMS Summer Research Fellow Program for medical students — 8-week paid research placements that build the next generation of members.",
+        "membership": "Active $200/yr, Resident $50/yr, Student free (typical published rates)",
+        "designScore": 6,
+        "socialPresence": "Facebook + scientific conference page — moderate",
+        "lessonForDma": "A named summer research fellowship for Dominican med students would create a powerful loyalty pipeline and PR moments."
+      },
+      {
+        "name": "Association of Haitian Physicians Abroad – New York Chapter (AMHE-NY)",
+        "url": "https://amhe-newyork.org/",
+        "location": "New York, NY (national org ~2,000 members US/Canada)",
+        "description": "Caribbean-immigrant medical association built around medical missions to Haiti and U.S. integration of Haitian-trained MDs. Closest mission-and-geography analog to DMA.",
+        "standoutFeature": "Branded medical-mission program to the homeland (Haiti) that doubles as recruitment, fundraising, and member retention.",
+        "membership": "Active $200/yr, Resident/Student reduced (typical AMHE national rate)",
+        "designScore": 5,
+        "socialPresence": "Facebook + chapter site; modest follower base",
+        "lessonForDma": "DMA could brand an annual medical mission to the Dominican Republic as its flagship cause — instant emotional differentiator."
+      },
+      {
+        "name": "New York Empire State Medical Association (ESMA)",
+        "url": "https://www.nyesma.org/",
+        "location": "New York State (NY affiliate of National Medical Association)",
+        "description": "NY state affiliate of the NMA — represents physicians and patients of African descent across the state; directly comparable as an ethnically-anchored physician advocacy body.",
+        "standoutFeature": "Direct line of advocacy into both the NMA national platform and NY state legislature — punches above its weight on policy.",
+        "membership": "Bundled with NMA national membership ($350 active physician)",
+        "designScore": 5,
+        "socialPresence": "Facebook @EmpireStateNMA — modest",
+        "lessonForDma": "Position DMA as the official state-level advocacy voice for Dominican-American physicians — formalize an advocacy/policy arm."
+      }
+    ],
+    "aspirationalNational": [
+      {
+        "name": "American Medical Association (AMA)",
+        "url": "https://www.ama-assn.org/",
+        "location": "Chicago, IL (founded 1847)",
+        "description": "Largest physician organization in the U.S. — convenes 190+ state and specialty societies. Operates the AMA Center for Digital Health and AI. The gold-standard digital experience for medical associations.",
+        "standoutFeature": "AMA Ed Hub + JAMA Network integration — a true digital learning platform with CME, certificates, and a personalized member dashboard.",
+        "membership": "$420/yr active physician; $45/yr resident; free for med students",
+        "designScore": 9,
+        "socialPresence": "Instagram ~330K, LinkedIn 1.2M followers — top-tier",
+        "lessonForDma": "Even a tiny community org should have a 'member dashboard' — one logged-in landing page with the next event, next CME, and renewal status."
+      },
+      {
+        "name": "American College of Physicians (ACP)",
+        "url": "https://www.acponline.org/",
+        "location": "Philadelphia, PA",
+        "description": "163,000-member internal medicine society. Publishes Annals of Internal Medicine. Best-in-class clinical-content site in the medical-association world.",
+        "standoutFeature": "ACP Online Learning Center with 280+ courses and 350+ CME hours bundled into member dues — turns membership into ROI on day one.",
+        "membership": "$610/yr active member; tiered for residents/students",
+        "designScore": 9,
+        "socialPresence": "Instagram ~50K, LinkedIn 300K+",
+        "lessonForDma": "Make CME the headline benefit on the homepage with an hour-counter — IMGs are credit-hungry and this is the most concrete value prop."
+      },
+      {
+        "name": "American Academy of Family Physicians (AAFP)",
+        "url": "https://www.aafp.org/",
+        "location": "Leawood, KS",
+        "description": "124,500 family physicians + residents + students. Cleanest, most accessible nonprofit medical-association website — a clear taxonomy and editorial voice.",
+        "standoutFeature": "Dedicated IMG residency-application landing page with toolkits and visa guidance — directly addresses DMA's exact audience.",
+        "membership": "$590/yr active physician",
+        "designScore": 9,
+        "socialPresence": "Instagram ~60K, Facebook 200K+",
+        "lessonForDma": "AAFP's IMG page is a reference template — DMA should publish its own IMG board-prep + residency-match toolkit as cornerstone SEO content."
+      },
+      {
+        "name": "National Hispanic Medical Association (NHMA)",
+        "url": "https://www.nhmamd.org/",
+        "location": "Washington, DC (founded 1994)",
+        "description": "Represents 50,000 Hispanic physicians nationally. Has an active New York City Chapter (chaired by Dr. Flores) — DMA's most direct national-network ally and aspirational benchmark.",
+        "standoutFeature": "Specialty Councils + Leadership Fellowship (the 'Leadership Fellowship Program' is a flagship career-development pipeline).",
+        "membership": "Individual $150/yr physician; $50/yr resident; $25/yr student; institutional tiers $1,000+",
+        "designScore": 7,
+        "socialPresence": "Instagram ~12K, LinkedIn ~17K — solid but not dominant",
+        "lessonForDma": "NHMA is the natural national umbrella — DMA should be a featured affiliate, then mirror NHMA's chapter-page template for its own members."
+      },
+      {
+        "name": "National Medical Association (NMA)",
+        "url": "https://nmanet.org/",
+        "location": "Silver Spring, MD (founded 1895)",
+        "description": "Oldest and largest organization for African-American physicians (50,000+). 130-year legacy gives it unmatched institutional gravity in the ethnic-physician space.",
+        "standoutFeature": "Annual Convention + Scientific Assembly is a 130-year-old flagship event — heritage as a brand asset.",
+        "membership": "$350/yr active; $50/yr resident; free for students",
+        "designScore": 7,
+        "socialPresence": "Instagram ~15K, LinkedIn 45K+",
+        "lessonForDma": "Lean into DMA's founding-1997 heritage — every site should foreground the founder story and a 'since 1997' line. Heritage = trust."
+      }
+    ],
+    "experienceCompetitors": [
+      {
+        "name": "UWorld",
+        "url": "https://www.uworld.com/",
+        "location": "Dallas, TX (global reach)",
+        "description": "The dominant USMLE Qbank — 3,600+ Step 1 questions; the IMG community's default board-prep platform. Competes for the same study hours DMA hopes to fill with mentorship.",
+        "standoutFeature": "Self-assessment exams with score predictors that have become the unofficial pre-test ritual for IMGs.",
+        "membership": "$319/30 days, $439/90 days, $719/2 years (Step 1)",
+        "designScore": 8,
+        "socialPresence": "Instagram ~190K, YouTube test-prep dominant",
+        "lessonForDma": "DMA can't out-Qbank UWorld, but it CAN run a free 'UWorld study group' with weekly accountability calls — wraps a paid product in DMA's community."
+      },
+      {
+        "name": "AMBOSS",
+        "url": "https://www.amboss.com/us",
+        "location": "Berlin / New York (global)",
+        "description": "Modern medical knowledge platform + Qbank. Beautifully designed, mobile-first; the design benchmark for medical education software.",
+        "standoutFeature": "Anki integration + study planner + score predictor in one elegant cross-device interface — the design north star for med-ed digital UX.",
+        "membership": "~$428/yr full Qbank + library",
+        "designScore": 10,
+        "socialPresence": "Instagram ~80K, very active TikTok and YouTube shorts",
+        "lessonForDma": "AMBOSS is what 'good design' looks like to a young IMG — DMA's site should feel modern and mobile-first, not like a 2008 nonprofit page."
+      },
+      {
+        "name": "Doximity",
+        "url": "https://www.doximity.com/",
+        "location": "San Francisco, CA",
+        "description": "'LinkedIn for doctors' — verified network of 3M+ U.S. healthcare professionals (85% of all U.S. physicians). Default identity layer for a working physician's digital life.",
+        "standoutFeature": "Workflow tools (DocFax, Dialer with caller-ID masking, AI Scribe, DoxGPT) embedded in the network — 650K prescribers actively use them.",
+        "membership": "Free for verified physicians; revenue from pharma + recruiting",
+        "designScore": 9,
+        "socialPresence": "App store: Top medical app; Instagram + LinkedIn very active",
+        "lessonForDma": "DMA can't replace Doximity but can become the Dominican-physician sub-network inside it — link members' Doximity profiles from the DMA directory."
+      },
+      {
+        "name": "IMGPrep",
+        "url": "https://www.imgprep.com/",
+        "location": "Washington, DC area (national, virtual)",
+        "description": "Residency-match consulting firm for IMGs since 2005 (A+ BBB). One-on-one consulting on ERAS, personal statement, U.S. clinical experience, interviews.",
+        "standoutFeature": "'SUVY' algorithm filters residency programs by Step scores, U.S. experience, visa status, and graduation year — proprietary tool turns chaos into a list.",
+        "membership": "Consulting packages typically $2,000-$8,000+ per cycle",
+        "designScore": 6,
+        "socialPresence": "YouTube + LinkedIn; modest",
+        "lessonForDma": "DMA could publish a free 'IMG-friendly NY residency programs' filterable list — instant SEO + lead magnet that would steal traffic from paid consultants."
+      }
+    ],
+    "communityTrustCompetitors": [
+      {
+        "name": "Alianza Dominicana Cultural Center",
+        "url": "https://www.alianzadominicanacc.org/",
+        "location": "530 W 166th Street, Washington Heights, NY 10032",
+        "description": "Multi-disciplinary Dominican arts/cultural center in Washington Heights — the cultural anchor for the same neighborhood DMA serves. Free arts, dance, music, tech classes.",
+        "standoutFeature": "Free programming model (arts, dance, percussion, tech) underwritten by Catholic Charities partnership — high-volume community footfall.",
+        "membership": "Free programs; donor-supported nonprofit",
+        "designScore": 6,
+        "socialPresence": "Instagram ~10K+, deep Washington Heights press coverage",
+        "lessonForDma": "Co-host community health fairs at Alianza's space — share their existing audience instead of building one from scratch."
+      },
+      {
+        "name": "Community Association of Progressive Dominicans (ACDP)",
+        "url": "https://acdp.org/",
+        "location": "Washington Heights + The Bronx",
+        "description": "Founded 1979 — oldest Dominican-immigrant-focused nonprofit in NYC. Education, human services, leadership development for Upper Manhattan + Bronx Dominican community.",
+        "standoutFeature": "Multi-program social-service depth (education, housing, leadership) — the community's go-to first call for any Dominican-immigrant need.",
+        "membership": "Free services; donor + grant funded",
+        "designScore": 5,
+        "socialPresence": "Facebook + Instagram modest; strong neighborhood word-of-mouth",
+        "lessonForDma": "Be the medical referral partner ACDP routes its community to — pitch a formal MOU and a co-branded health-resources page."
+      },
+      {
+        "name": "Northern Manhattan Improvement Corporation (NMIC)",
+        "url": "https://www.nmic.org/",
+        "location": "Northern Manhattan (founded 1979)",
+        "description": "Bilingual (ES/EN) social-services powerhouse for Upper Manhattan low-income residents — housing law, adult ed, workforce, health education, DV intervention. All services free.",
+        "standoutFeature": "Fully bilingual ES/EN service delivery as a non-negotiable standard — sets the bar for what 'serving Northern Manhattan' looks like.",
+        "membership": "Free; nonprofit revenue from grants + government contracts",
+        "designScore": 7,
+        "socialPresence": "LinkedIn 5K+, modest Instagram, strong press",
+        "lessonForDma": "Cross-refer: DMA physicians need NMIC's housing/legal help for their patients; NMIC clients need DMA-vetted bilingual doctors. Build a referral form on both sites."
+      },
+      {
+        "name": "CUNY Dominican Studies Institute (DSI)",
+        "url": "https://www.ccny.cuny.edu/dsi",
+        "location": "City College of New York, Harlem",
+        "description": "Only university-based research institute in U.S. focused on Dominicans. Library, archives, research, fellowships. Just secured $3.1M federal funding (2026).",
+        "standoutFeature": "Authoritative academic voice — when media cover Dominican-American topics, DSI gets quoted. 'First Blacks in the Americas' digital project is widely cited.",
+        "membership": "Free public access; competitive student fellowships",
+        "designScore": 7,
+        "socialPresence": "Strong press + academic citation footprint; modest social",
+        "lessonForDma": "Partner with DSI to publish an annual 'State of Dominican Health in NYC' report — instant authority + earned media every year."
+      }
+    ]
+  },
+  "nicheOpportunities": [
+    {
+      "opportunity": "Bilingual ES/EN AI voice agent for community health questions",
+      "why": "Dominican community in Northern Manhattan is bilingual; many older patients prefer Spanish-first phone interaction; no peer org offers 24/7 voice triage in DR-Spanish dialect.",
+      "exampleExecution": "Embed a click-to-call AI agent on dmanewyork.com that answers basic health-system navigation questions in Dominican Spanish — 'Where do I go for X?', 'Do I need insurance?', 'Find me a Dominican doctor near 181st St' — and warm-transfers to a DMA volunteer when needed."
+    },
+    {
+      "opportunity": "Live IMG board-prep cohort tracker with weekly accountability",
+      "why": "UWorld/Kaplan/AMBOSS sell content but no community; IMGs studying alone burn out; DMA's free-for-members cohort would build loyalty and pass-rate brag stats.",
+      "exampleExecution": "12-week 'DMA Step 1 Cohort' page: members enroll, weekly Zoom + WhatsApp study group, public progress dashboard ('22 of 30 cohort members on track'), DMA mentor pairings, end-of-cohort pass-rate published as proof for next cycle."
+    },
+    {
+      "opportunity": "Doctor directory with insurance + language + walking-distance filters for Northern Manhattan",
+      "why": "ZocDoc/Healthgrades don't filter by 'speaks Dominican Spanish' or 'accepts MetroPlus + Fidelis'; community patients struggle to find culturally-aligned doctors who take their plan.",
+      "exampleExecution": "Public DMA 'Find a Doctor' tool: filter by Spanish-fluency level, insurance accepted, walking distance from a subway stop, languages other than ES/EN, gender, sub-specialty. Free for patients, opt-in profile for member physicians (acquisition tool for DMA membership)."
+    },
+    {
+      "opportunity": "Annual DMA Medical Mission to the Dominican Republic — public storytelling engine",
+      "why": "AMHE-NY does this for Haiti and it drives their entire emotional brand; DMA has an obvious geographic and cultural counterpart and zero similar program is owned by a NY org.",
+      "exampleExecution": "Annual 7-day mission to a partner clinic in DR; each member-physician sponsored by name; mission micro-site with daily photo/video updates, patient counter, 'donate-a-day' giving form. Generates year-round content + donor pipeline."
+    },
+    {
+      "opportunity": "DMA Scholarship + Research Fellowship for Dominican-heritage med students at CUNY/Columbia/Sinai",
+      "why": "CAMS does it for Chinese-American students and it's their highest-leverage pipeline program; named scholarships compound DMA's brand equity year over year.",
+      "exampleExecution": "$5,000 named DMA Summer Research Fellowship awarded to 2-3 Dominican-heritage med students annually; recipients featured in dedicated site section with project posters, mentor quotes, and a multi-year 'Where they are now' alumni map."
+    }
+  ],
+  "marketGaps": [
+    "No ethnic-physician medical association in NY tri-state has a genuinely modern, mobile-first website — the entire category designs like 2010-era nonprofits, leaving design as a wide-open differentiator.",
+    "No one offers a true bilingual ES/EN site experience built native (not Google-Translate retrofit) for the Dominican-physician + Dominican-patient dual audience.",
+    "No public-facing IMG residency-match toolkit owned by a NY ethnic-physician org — IMGPrep charges thousands for what DMA could publish free as both SEO content and member benefit.",
+    "No 'find a Dominican doctor near me' directory with insurance + language filters — a clear consumer-facing utility that nobody in the ethnic-physician space has built.",
+    "No live event or video content strategy — the entire category posts photo recaps after the fact, missing the discoverability of livestreamed CME, member spotlight reels, or short-form Instagram/TikTok health-myth-busting in Spanish.",
+    "No peer org has a transparent 'impact dashboard' (members helped, residencies matched, patients served, scholarships awarded) — trust + fundraising both suffer for it.",
+    "Membership signup is friction-heavy across the category — most require PDF download, email, then wait for invoice. A modern Stripe-powered one-click join + auto-renew would be a category first."
+  ],
+  "designTrends": [
+    "The medical-association nonprofit category is design-stagnant — heavy use of stock-photo medical headshots, navy/teal palettes, generic Bootstrap templates, and PDF-heavy resource pages. Looks dated next to AMBOSS or Doximity.",
+    "Best-in-class national bodies (AMA, ACP, AAFP) have moved to clean editorial design with strong typography, member-dashboard logged-in experiences, and modular content cards — but local affiliates haven't followed.",
+    "Bilingual sites in this space are almost always Google-Translate widgets or duplicate pages with broken parity — true design-system bilingualism is virtually unseen.",
+    "Modern medical-ed brands (AMBOSS, Osmosis, Sketchy, Doximity) have set a new visual benchmark IMGs see daily — clean sans-serif, generous whitespace, real product screenshots, dark-mode aware. Ethnic-physician orgs look 15 years behind.",
+    "Video and motion are absent — almost every peer site is static images and PDFs. Even simple looping hero video of a real event would feel cinematic relative to category norms.",
+    "Trust signals are under-used — almost no peer org displays member counts, founding year prominently, board headshots with bios, or third-party press logos. Easy wins for credibility.",
+    "Mobile experience is uniformly poor — the audience (younger IMGs, immigrant patients) is mobile-first, but most peer sites still treat mobile as an afterthought."
+  ]
+}

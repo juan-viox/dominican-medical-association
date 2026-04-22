@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Site Build Proposal — Dominican Medical Association</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0B2A4A;
+    --navy-dark: #061A2F;
+    --crimson: #C8102E;
+    --saffron: #E8A04C;
+    --saffron-soft: #F4C58A;
+    --palm: #3F7D5C;
+    --cream: #F5EFE3;
+    --parchment: #FAF6EE;
+    --stone: #E5E7EB;
+    --ink: #1A1A1A;
+    --muted: #6B7280;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.6;
+    font-feature-settings: "ss01", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+  .container { max-width: 1240px; margin: 0 auto; padding: 0 32px; }
+  h1, h2, h3, h4 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; line-height: 1.1; letter-spacing: -0.02em; }
+
+  /* === HERO === */
+  .cover {
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 100%);
+    color: var(--cream);
+    display: flex;
+    align-items: center;
+    padding: 64px 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .cover::before {
+    content: '';
+    position: absolute;
+    top: -200px; right: -200px;
+    width: 700px; height: 700px;
+    background: radial-gradient(circle, var(--saffron) 0%, transparent 70%);
+    opacity: 0.20;
+    border-radius: 50%;
+  }
+  .cover::after {
+    content: '';
+    position: absolute;
+    bottom: -300px; left: -200px;
+    width: 800px; height: 800px;
+    background: radial-gradient(circle, var(--crimson) 0%, transparent 70%);
+    opacity: 0.10;
+    border-radius: 50%;
+  }
+  .cover-content { position: relative; z-index: 2; }
+  .cover-mark {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 56px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(245,239,227,0.15);
+  }
+  .cover-mark .seal {
+    width: 56px; height: 56px;
+    border-radius: 50%;
+    background: var(--saffron);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    color: var(--navy);
+    font-size: 22px;
+  }
+  .cover-mark .lockup {
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-size: 12px;
+    color: rgba(245,239,227,0.7);
+    line-height: 1.4;
+  }
+  .cover-mark .lockup strong { color: var(--cream); display: block; font-weight: 500; letter-spacing: 0.16em; }
+  .eyebrow {
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--saffron);
+    margin-bottom: 24px;
+    font-weight: 500;
+  }
+  .cover h1 {
+    font-size: clamp(48px, 7vw, 96px);
+    font-weight: 500;
+    line-height: 1.02;
+    margin-bottom: 32px;
+    max-width: 1000px;
+  }
+  .cover h1 em {
+    font-style: italic;
+    color: var(--saffron);
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+  }
+  .cover .lede {
+    font-size: 22px;
+    max-width: 720px;
+    color: rgba(245,239,227,0.8);
+    margin-bottom: 56px;
+    line-height: 1.5;
+  }
+  .cover-meta {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    padding-top: 32px;
+    border-top: 1px solid rgba(245,239,227,0.15);
+  }
+  .meta-label {
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    color: var(--saffron);
+    margin-bottom: 8px;
+    font-weight: 500;
+  }
+  .meta-val {
+    font-family: 'Fraunces', serif;
+    font-size: 18px;
+    color: var(--cream);
+    font-weight: 500;
+  }
+
+  /* === SECTIONS === */
+  section { padding: 96px 0; }
+  .section-eyebrow {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--crimson);
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+  .section-title {
+    font-size: clamp(32px, 4vw, 56px);
+    margin-bottom: 16px;
+    color: var(--navy);
+    max-width: 920px;
+  }
+  .section-sub {
+    font-size: 18px;
+    color: var(--muted);
+    max-width: 720px;
+    margin-bottom: 56px;
+  }
+
+  /* === EXEC SUMMARY === */
+  .summary-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 40px;
+  }
+  .summary-block {
+    padding: 32px;
+    border-radius: 4px;
+  }
+  .summary-block.before {
+    background: var(--parchment);
+    border: 1px solid var(--stone);
+  }
+  .summary-block.after {
+    background: var(--navy);
+    color: var(--cream);
+  }
+  .summary-block h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: var(--navy);
+  }
+  .summary-block.after h3 { color: var(--saffron); }
+  .summary-block ul { list-style: none; }
+  .summary-block li {
+    padding: 10px 0;
+    font-size: 15px;
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+    display: flex;
+    gap: 12px;
+  }
+  .summary-block.after li { border-bottom: 1px solid rgba(245,239,227,0.1); }
+  .summary-block li::before {
+    content: '✕';
+    color: var(--crimson);
+    font-weight: bold;
+    flex-shrink: 0;
+  }
+  .summary-block.after li::before {
+    content: '✓';
+    color: var(--saffron);
+  }
+
+  /* === BRAND DIRECTION === */
+  .brand-direction {
+    background: var(--parchment);
+  }
+  .brand-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: start;
+    margin-top: 40px;
+  }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .swatch {
+    aspect-ratio: 1.3;
+    border-radius: 4px;
+    padding: 18px;
+    color: var(--cream);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 11px;
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    position: relative;
+    overflow: hidden;
+  }
+  .swatch .hex {
+    font-family: 'Fraunces', serif;
+    text-transform: none;
+    letter-spacing: 0;
+    font-size: 22px;
+    font-weight: 600;
+    color: inherit;
+  }
+  .swatch.dark { color: var(--cream); }
+  .swatch.light { color: var(--navy); }
+  .type-spec {
+    background: var(--cream);
+    border: 1px solid var(--stone);
+    padding: 28px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+  }
+  .type-spec .role {
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: var(--saffron);
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  .type-spec .name {
+    color: var(--navy);
+    margin-bottom: 12px;
+  }
+  .type-spec .sample {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .type-spec .display { font-family: 'Fraunces', serif; font-size: 36px; font-weight: 600; line-height: 1.1; letter-spacing: -0.02em; }
+  .type-spec .body-sample { font-family: 'Inter', sans-serif; font-size: 17px; font-weight: 400; line-height: 1.5; color: var(--ink); }
+  .type-spec .accent-sample { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 24px; color: var(--ink); }
+  .type-spec .upper-sample { font-family: 'Jost', sans-serif; text-transform: uppercase; font-size: 14px; letter-spacing: 0.2em; color: var(--ink); font-weight: 500; }
+
+  /* === SECTIONS PROPOSED === */
+  .sections-list {
+    display: grid;
+    gap: 16px;
+    margin-top: 40px;
+  }
+  .sec-row {
+    display: grid;
+    grid-template-columns: 64px 1fr 240px 200px;
+    gap: 24px;
+    padding: 24px;
+    background: var(--parchment);
+    border: 1px solid var(--stone);
+    border-radius: 4px;
+    align-items: start;
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .sec-row:hover {
+    transform: translateX(4px);
+    border-color: var(--saffron);
+  }
+  .sec-num {
+    font-family: 'Fraunces', serif;
+    font-size: 36px;
+    color: var(--saffron);
+    font-weight: 500;
+    line-height: 1;
+  }
+  .sec-name {
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    color: var(--navy);
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  .sec-desc {
+    font-size: 14px;
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  .sec-module {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: var(--navy);
+    background: var(--cream);
+    padding: 6px 10px;
+    border-radius: 3px;
+    border: 1px solid var(--stone);
+    align-self: start;
+    text-align: center;
+    line-height: 1.3;
+  }
+  .sec-effect {
+    font-size: 12px;
+    color: var(--muted);
+    font-style: italic;
+    line-height: 1.4;
+  }
+  .sec-effect strong {
+    color: var(--crimson);
+    font-style: normal;
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  /* === HERO CONCEPT === */
+  .hero-concept {
+    background: var(--navy);
+    color: var(--cream);
+  }
+  .hero-concept .section-title { color: var(--cream); }
+  .hero-concept .section-eyebrow { color: var(--saffron); }
+  .hero-concept .section-sub { color: rgba(245,239,227,0.7); }
+
+  .concept-card {
+    background: rgba(245,239,227,0.04);
+    border: 1px solid rgba(245,239,227,0.15);
+    padding: 40px;
+    border-radius: 4px;
+    margin-top: 40px;
+    backdrop-filter: blur(10px);
+  }
+  .concept-card h3 {
+    font-size: 32px;
+    color: var(--saffron);
+    margin-bottom: 24px;
+  }
+  .concept-card .scene {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 22px;
+    line-height: 1.5;
+    color: var(--cream);
+    border-left: 2px solid var(--saffron);
+    padding-left: 24px;
+    margin-bottom: 32px;
+  }
+  .concept-detail {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-top: 24px;
+  }
+  .concept-detail h4 {
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    color: var(--saffron);
+    margin-bottom: 12px;
+    font-weight: 500;
+  }
+  .concept-detail p {
+    font-size: 14px;
+    color: rgba(245,239,227,0.85);
+    line-height: 1.6;
+  }
+  .anti-list {
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(245,239,227,0.1);
+  }
+  .anti-list .label {
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    color: var(--crimson);
+    margin-bottom: 16px;
+    font-weight: 600;
+  }
+  .anti-list ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+  .anti-list li {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: rgba(245,239,227,0.6);
+    background: rgba(200,16,46,0.12);
+    border: 1px solid rgba(200,16,46,0.3);
+    padding: 6px 12px;
+    border-radius: 3px;
+  }
+  .anti-list li::before {
+    content: '✕ ';
+    color: var(--crimson);
+  }
+
+  /* === DIFFERENTIATORS === */
+  .diff-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    gap: 24px;
+    margin-top: 40px;
+  }
+  .diff-card {
+    background: var(--parchment);
+    border: 1px solid var(--stone);
+    border-top: 3px solid var(--saffron);
+    padding: 32px;
+    border-radius: 0 0 4px 4px;
+  }
+  .diff-card h3 {
+    font-size: 22px;
+    color: var(--navy);
+    margin-bottom: 12px;
+  }
+  .diff-card p {
+    font-size: 14px;
+    color: var(--ink);
+    line-height: 1.6;
+    margin-bottom: 16px;
+  }
+  .diff-card .badge {
+    display: inline-block;
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: var(--crimson);
+    background: var(--cream);
+    border: 1px solid var(--crimson);
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-weight: 600;
+  }
+
+  /* === VOICE AGENT === */
+  .voice-callout {
+    background: linear-gradient(135deg, var(--saffron) 0%, var(--saffron-soft) 100%);
+    color: var(--navy);
+    padding: 80px 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .voice-callout::before {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(11,42,74,0.15) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+  .voice-callout .container { position: relative; z-index: 2; }
+  .voice-grid {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 64px;
+    align-items: center;
+  }
+  .voice-callout h2 {
+    font-size: clamp(40px, 5vw, 64px);
+    color: var(--navy);
+    margin-bottom: 20px;
+    font-weight: 500;
+  }
+  .voice-callout h2 em {
+    font-style: italic;
+    font-family: 'Cormorant Garamond', serif;
+  }
+  .voice-callout p {
+    font-size: 17px;
+    color: var(--navy);
+    line-height: 1.6;
+  }
+  .voice-features {
+    background: rgba(11,42,74,0.08);
+    padding: 24px;
+    border-radius: 4px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(11,42,74,0.15);
+  }
+  .voice-features li {
+    list-style: none;
+    padding: 8px 0;
+    font-size: 14px;
+    color: var(--navy);
+    border-bottom: 1px solid rgba(11,42,74,0.1);
+    display: flex;
+    gap: 12px;
+  }
+  .voice-features li:last-child { border-bottom: none; }
+  .voice-features li::before {
+    content: '◆';
+    color: var(--crimson);
+    flex-shrink: 0;
+  }
+
+  /* === TIMELINE === */
+  .timeline-grid {
+    display: grid;
+    grid-template-columns: repeat(11, 1fr);
+    gap: 8px;
+    margin-top: 40px;
+    overflow-x: auto;
+  }
+  .phase {
+    background: var(--parchment);
+    border: 1px solid var(--stone);
+    padding: 20px 12px;
+    border-radius: 4px;
+    text-align: center;
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .phase:hover {
+    transform: translateY(-4px);
+    border-color: var(--saffron);
+  }
+  .phase-num {
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    color: var(--saffron);
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  .phase-name {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    color: var(--navy);
+    font-weight: 500;
+    line-height: 1.3;
+  }
+
+  /* === TECH STACK === */
+  .tech-stack {
+    background: var(--parchment);
+  }
+  .tech-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-top: 40px;
+  }
+  .tech-pill {
+    background: var(--cream);
+    border: 1px solid var(--stone);
+    padding: 16px 20px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .tech-pill .dot {
+    width: 8px; height: 8px;
+    background: var(--palm);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .tech-pill .label {
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    color: var(--muted);
+    display: block;
+  }
+  .tech-pill .name {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: var(--navy);
+    font-weight: 500;
+  }
+
+  /* === FINAL CTA === */
+  .final-cta {
+    background: var(--navy-dark);
+    color: var(--cream);
+    text-align: center;
+    padding: 120px 0;
+  }
+  .final-cta h2 {
+    font-size: clamp(40px, 5vw, 64px);
+    color: var(--cream);
+    margin-bottom: 24px;
+    font-weight: 500;
+    max-width: 880px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .final-cta h2 em {
+    font-style: italic;
+    color: var(--saffron);
+    font-family: 'Cormorant Garamond', serif;
+  }
+  .final-cta p {
+    font-size: 18px;
+    color: rgba(245,239,227,0.7);
+    max-width: 640px;
+    margin: 0 auto 48px;
+  }
+  .approve-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--saffron);
+    color: var(--navy);
+    padding: 18px 40px;
+    border-radius: 4px;
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s;
+  }
+  .approve-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 32px rgba(232,160,76,0.3);
+  }
+
+  /* === FOOTER === */
+  footer {
+    background: var(--navy-dark);
+    color: rgba(245,239,227,0.6);
+    padding: 32px 0;
+    text-align: center;
+    font-size: 12px;
+    border-top: 1px solid rgba(245,239,227,0.1);
+  }
+  footer .meta {
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 10px;
+    opacity: 0.6;
+  }
+
+  /* === RESPONSIVE === */
+  @media (max-width: 900px) {
+    .summary-grid, .brand-grid, .voice-grid, .concept-detail { grid-template-columns: 1fr; gap: 32px; }
+    .cover-meta { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .sec-row { grid-template-columns: 48px 1fr; gap: 16px; }
+    .sec-module, .sec-effect { grid-column: 2; }
+    .timeline-grid { grid-template-columns: repeat(4, 1fr); }
+    section { padding: 64px 0; }
+  }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<header class="cover">
+  <div class="container cover-content">
+    <div class="cover-mark">
+      <div class="seal">D</div>
+      <div class="lockup">
+        <strong>VioX AI · Cinematic Sites Studio</strong>
+        Site Build Proposal · Confidential
+      </div>
+    </div>
+
+    <div class="eyebrow">Phase 0 Deliverable · Checkpoint Review</div>
+    <h1>A cinematic, bilingual flagship for <em>Dominican medicine</em> in New York.</h1>
+    <p class="lede">A 28-year institution deserves a digital presence that matches its weight. This proposal outlines the build that puts DMA in a category of one — Caribbean-Modernist Civic, integrated EN/ES, AMBOSS-grade craft.</p>
+
+    <div class="cover-meta">
+      <div>
+        <div class="meta-label">Prepared For</div>
+        <div class="meta-val">Dominican Medical Association</div>
+      </div>
+      <div>
+        <div class="meta-label">Vibe Direction</div>
+        <div class="meta-val">Caribbean-Modernist Civic</div>
+      </div>
+      <div>
+        <div class="meta-label">Timeline</div>
+        <div class="meta-val">10-day build</div>
+      </div>
+      <div>
+        <div class="meta-label">Date</div>
+        <div class="meta-val">April 21, 2026</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- EXEC SUMMARY -->
+<section>
+  <div class="container">
+    <div class="section-eyebrow">01 · Executive Summary</div>
+    <h2 class="section-title">DMA has the substance. The site doesn't show it.</h2>
+    <p class="section-sub">Wide gap between institutional reality and digital expression. A 1997-founded org with real Columbia partnerships shouldn't have a site that links "Buscar Doctor" to a page of inspirational quotes.</p>
+
+    <div class="summary-grid">
+      <div class="summary-block before">
+        <h3>Today · dmanewyork.com</h3>
+        <ul>
+          <li>WordPress template, last news post Jan 2023</li>
+          <li>"Buscar Doctor" nav link goes to a quotes page (/frases/)</li>
+          <li>Gallery returns 404, test Stripe URL exposed in production</li>
+          <li>Placeholder text "Texto a agregar" still visible publicly</li>
+          <li>No language switcher; English /about/ returns 404</li>
+          <li>Two parallel Instagram accounts; no LinkedIn; no YouTube</li>
+          <li>Generic blue-on-white, no Dominican cultural identity</li>
+          <li>$90K expenses on $69K revenue — operating at deficit</li>
+        </ul>
+      </div>
+
+      <div class="summary-block after">
+        <h3>The Build · 10 Days</h3>
+        <ul>
+          <li>Cinematic scroll-driven video hero (Seedance 2.0, 1080p)</li>
+          <li>Native bilingual EN/ES with /en/ + /es/ paths preserving scroll</li>
+          <li>NPI-verified Doctor Directory with insurance + language filters</li>
+          <li>Caribbean-Modernist Civic palette (Navy + Saffron + Crimson)</li>
+          <li>Fraunces serif + Inter editorial typography pairing</li>
+          <li>"Dr. Asistente" bilingual AI voice agent on Twilio phone line</li>
+          <li>Live IMG board-prep cohort tracker, impact dashboard</li>
+          <li>Stripe membership + tiered donations, GitHub auto-deploy</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BRAND DIRECTION -->
+<section class="brand-direction">
+  <div class="container">
+    <div class="section-eyebrow">02 · Visual Direction</div>
+    <h2 class="section-title">Caribbean-Modernist Civic.</h2>
+    <p class="section-sub">Lands in white space no competitor occupies — warm + medically credible + culturally specific. Differentiates from every blue-on-white peer in the category.</p>
+
+    <div class="brand-grid">
+      <div>
+        <h3 style="color: var(--navy); margin-bottom: 24px; font-size: 20px;">Palette</h3>
+        <div class="palette-grid">
+          <div class="swatch dark" style="background: #0B2A4A;">
+            <span>Ocean Navy</span>
+            <span class="hex">#0B2A4A</span>
+          </div>
+          <div class="swatch dark" style="background: #C8102E;">
+            <span>Caduceus Crimson</span>
+            <span class="hex">#C8102E</span>
+          </div>
+          <div class="swatch light" style="background: #E8A04C;">
+            <span>Antillean Saffron</span>
+            <span class="hex">#E8A04C</span>
+          </div>
+          <div class="swatch dark" style="background: #3F7D5C;">
+            <span>Palm Green</span>
+            <span class="hex">#3F7D5C</span>
+          </div>
+          <div class="swatch light" style="background: #F5EFE3; border: 1px solid var(--stone);">
+            <span>Sand Cream</span>
+            <span class="hex">#F5EFE3</span>
+          </div>
+          <div class="swatch dark" style="background: #1A1A1A;">
+            <span>Inwood Midnight</span>
+            <span class="hex">#1A1A1A</span>
+          </div>
+        </div>
+        <p style="font-size: 13px; color: var(--muted); margin-top: 20px; font-style: italic; line-height: 1.6;">Navy reads medical/authoritative. Saffron is the differentiator — no competitor uses warm gold. Cream replaces sterile white. Red reserves cultural specificity for advocacy moments.</p>
+      </div>
+
+      <div>
+        <h3 style="color: var(--navy); margin-bottom: 24px; font-size: 20px;">Typography</h3>
+
+        <div class="type-spec">
+          <div class="role">Display · Editorial</div>
+          <div class="display name">Fraunces</div>
+          <p class="sample">Variable serif with optical sizes — feels like a medical journal that respects Caribbean editorial tradition.</p>
+        </div>
+
+        <div class="type-spec">
+          <div class="role">Body · Reading</div>
+          <p class="body-sample name">Inter</p>
+          <p class="sample">Clean modern sans-serif for body, captions, and UI. High legibility at all sizes for medical content density.</p>
+        </div>
+
+        <div class="type-spec">
+          <div class="role">Accent · Pull Quotes</div>
+          <p class="accent-sample name">Cormorant Garamond italic</p>
+          <p class="sample">Drop-cap moments, doctor-spotlight names, marquee italic strip.</p>
+        </div>
+
+        <div class="type-spec">
+          <div class="role">Eyebrows · Labels</div>
+          <p class="upper-sample name">Jost · Uppercase</p>
+          <p class="sample">Section eyebrows, marquee uppercase strip, button labels.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HERO CONCEPT -->
+<section class="hero-concept">
+  <div class="container">
+    <div class="section-eyebrow">03 · Hero Animation Concept</div>
+    <h2 class="section-title">Cinematic doctor-portrait scroll reveal.</h2>
+    <p class="section-sub">A slow-pan video (Seedance 2.0, 1080p, 8–12s loop) of a Dominican-heritage physician in Washington Heights — captured at golden hour with cinematic color grade matching the brand palette.</p>
+
+    <div class="concept-card">
+      <h3>The Opening Frame</h3>
+      <p class="scene">A morning sun rakes across the medical district at 181st Street. A Dominican-heritage physician — white coat, stethoscope — walks toward the camera in slow motion. Behind, the Inwood treeline and the Manhattan skyline blur in gentle parallax. The image holds; warm shadows, cool highlights. As you scroll, the hero parallax-shifts and the headline crossfades over in Fraunces serif: <em>"Médicos unidos en esfuerzos y avances para la comunidad. Desde 1997."</em></p>
+
+      <div class="concept-detail">
+        <div>
+          <h4>Supporting Motion</h4>
+          <p>Scroll-driven number counters for impact stats ("1,200+ Dominican physicians serving NYC"). Hover-reveal on doctor profile cards. Sticky bilingual EN/ES toggle with smooth language-swap fade. Marquee scroll of partner hospital logos (Columbia, Mount Sinai, NewYork-Presbyterian, Montefiore, NYU Langone).</p>
+        </div>
+        <div>
+          <h4>Easing & Tone</h4>
+          <p>cubic-bezier(0.16, 1, 0.3, 1) — easeOutExpo for editorial restraint. No bouncy elastic, no scroll-jacking. Frame 1 preloads instantly; remaining 121 frames lazy-load while the user reads the headline. The whole motion vocabulary feels like turning pages of a print magazine.</p>
+        </div>
+      </div>
+
+      <div class="anti-list">
+        <div class="label">Anti-Patterns We Avoid</div>
+        <ul>
+          <li>Carousel hero</li>
+          <li>Autoplay audio</li>
+          <li>Scroll-jacking</li>
+          <li>Bouncy easing</li>
+          <li>Stock photography</li>
+          <li>Lorem ipsum</li>
+          <li>Cold corporate blue</li>
+          <li>Sans-everything</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTIONS PROPOSED -->
+<section>
+  <div class="container">
+    <div class="section-eyebrow">04 · Site Architecture</div>
+    <h2 class="section-title">14 sections, 10 cinematic modules.</h2>
+    <p class="section-sub">Each section maps to a proven cinematic-sites module. No carousels, no static walls of text — every block has its own scroll-driven behavior.</p>
+
+    <div class="sections-list">
+
+      <div class="sec-row">
+        <div class="sec-num">01</div>
+        <div>
+          <div class="sec-name">Hero · Scroll-Driven Video</div>
+          <div class="sec-desc">Dominican physician in Washington Heights, Seedance-generated 1080p, 121 frames. Bilingual EN/ES toggle, sticky transparent nav.</div>
+        </div>
+        <div class="sec-module">canvas-frame-engine</div>
+        <div class="sec-effect"><strong>Effect</strong>GSAP ScrollTrigger scrub, frame-by-frame pull through the 5s clip</div>
+      </div>
+
+      <div class="sec-row">
+        <div class="sec-num">02</div>
+        <div>
+          <div class="sec-name">Mission Mask Reveal</div>
+          <div class="sec-desc">Spanish word "Salud" or "Comunidad" reveals via clip-path scroll-fill in saffron + crimson gradient.</div>
+        </div>
+        <div class="sec-module">text-mask</div>
+        <div class="sec-effect"><strong>Effect</strong>Clip-path scroll-driven gradient sweep</div>
+      </div>
+
+      <div class="sec-row">
+        <div class="sec-num">03</div>
+        <div>
+          <div class="sec-name">Hero Transition Marquee</div>
+          <div class="sec-desc">Two-row infinite scroll. Row 1: italic Cormorant — "USMLE prep · Community health · Doctor referrals · Medical missions". Row 2: uppercase Jost — "EDUCACIÓN · COMUNIDAD · ABOGACÍA · MENTORÍA".</div>
+        </div>
+        <div class="sec-module">kinetic-marquee</div>
+        <div class="sec-effect"><strong>Effect</strong>Scroll-velocity reactive infinite scroll</div>
+      </div>
+
+      <div class="sec-row">
+        <div class="sec-num">04</div>
+        <div>
+          <div class="sec-name">About · Since 1997</div>
+          <div class="sec-desc">Split-scroll layout. Left: founder story, "Médicos unidos en esfuerzos y avances para la comunidad." Right: archival photo + impact counters (28 years, 1,200+ physicians, 6 programs).</div>
+        </div>
+        <div class="sec-module">split-scroll + odometer</div>
+        <div class="sec-effect"><strong>Effect</strong>Sticky text + counting numbers on entry</div>
+      </div>
+
+      <div class="sec-row">
+        <div class="sec-num">05</div>
+        <div>
+          <div class="sec-name">Programs · Sticky Stack</div>
+          <div class="sec-desc">USMLE Board Prep · Community Health Education · Residency Match Network · Doctor Directory · Annual Gala & CME · Medical Missions to DR. Sticky visual preview + scrolling cards.</div>
+        </div>
+        <div class="sec-module">sticky-stack</div>
+        <div class="sec-effect"><strong>Effect</strong>Pinned visual + parallax program detail</div>
+      </div>
+
+      <div class="sec-row">
+        <div class="sec-num">06</div>
+        <div>
+          <div class="sec-name">Doctor Directory · Searchable</div>
+          <div class="sec-desc">NPI-verified search: filter by specialty, borough, language, insurance accepted. Magnetic grid of physician cards with hover-reveal of credentials.</div>
+        </div>
+        <div class="sec-module">magnetic-grid</div>
+        <div class="sec-effect"><strong>Effect</strong>Live filter + hover-lift on cards</div>
+      </div>
+
+      <div class="sec-row">
+        <div class="sec-num">07</div>
+        <div>
+          <div class="sec-name">Doctor Spotlight · Editorial</div>
+          <div class="sec-desc">Long-form magazine-style member feature. Custom photography, drop-cap pull quote, OG share-card. Rotates monthly.</div>
+        </div>
+        <div class="sec-module">curtain-reveal</div>
+        <div class="sec-effect"><strong>Effect</strong>Theater-curtain panel parts on scroll</div>
+      </div>
+
+      <div class="sec-row">
+        <div class="sec-num">08</div>
+        <div>
+          <div class="sec-name">Events & News · Calendar</div>
+          <div class="sec-desc">Inwood/WaHi-specific health calendar with map view, free clinic schedule, screening events, monthly conference (coordinated by Dr. Mendez), annual gala.</div>
+        </div>
+        <div class="sec-module">accordion-slider</div>
+        <div class="sec-effect"><strong>Effect</strong>Expandable event cards with date pegs</div>
+      </div>
+
+      <div class="sec-row">
+        <div class="sec-num">09</div>
+        <div>
+          <div class="sec-name">Leadership Board</div>
+          <div class="sec-desc">Board of Directors with photos, NPI numbers, hospital affiliations, bilingual bios. Featuring Dr. Douglas Mendez (Co-Chair, Columbia Sergievsky/Taub).</div>
+        </div>
+        <div class="sec-module">flip-cards</div>
+        <div class="sec-effect"><strong>Effect</strong>3D flip on hover reveals bio + credentials</div>
+      </div>
+
+      <div class="sec-row">
+        <div class="sec-num">10</div>
+        <div>
+          <div class="sec-name">Partner Hospital Wall</div>
+          <div class="sec-desc">Logo marquee: Columbia, NewYork-Presbyterian, Mount Sinai, Montefiore, NYU Langone. Includes recent partnership feature: "Surgical Management of Movement Disorders" (March 2025).</div>
+        </div>
+        <div class="sec-module">kinetic-marquee</div>
+        <div class="sec-effect"><strong>Effect</strong>Continuous logo scroll, scroll-velocity reactive</div>
+      </div>
+
+      <div class="sec-row">
+        <div class="sec-num">11</div>
+        <div>
+          <div class="sec-name">Member Testimonials</div>
+          <div class="sec-desc">Real Dominican-heritage physicians with full name + hospital + specialty + photo. Auto-scrolling sticky cards on dark background.</div>
+        </div>
+        <div class="sec-module">sticky-cards</div>
+        <div class="sec-effect"><strong>Effect</strong>Stacked cards reveal sequentially on scroll</div>
+      </div>
+
+      <div class="sec-row">
+        <div class="sec-num">12</div>
+        <div>
+          <div class="sec-name">Get Involved · Membership + Donate</div>
+          <div class="sec-desc">Stripe-powered one-click join + tiered membership (Active / Resident / Student / Sponsor). Donation tiers with named impact ("$50 funds 1 IMG mock-interview hour").</div>
+        </div>
+        <div class="sec-module">mesh-gradient + flip-cards</div>
+        <div class="sec-effect"><strong>Effect</strong>Animated saffron mesh background, tier flip</div>
+      </div>
+
+      <div class="sec-row">
+        <div class="sec-num">13</div>
+        <div>
+          <div class="sec-name">Newsletter · Bilingual Signup</div>
+          <div class="sec-desc">Independent EN/ES subscriber lists. Spanish-language "¡Escucha Esto!" pattern adapted from Hispanic Federation.</div>
+        </div>
+        <div class="sec-module">inline-form</div>
+        <div class="sec-effect"><strong>Effect</strong>Toggle-aware form with confirmation animation</div>
+      </div>
+
+      <div class="sec-row">
+        <div class="sec-num">14</div>
+        <div>
+          <div class="sec-name">Contact + Footer</div>
+          <div class="sec-desc">5030 Broadway Suite 656 · (646) 943-1502 · info@dmanewyork.com. Trust badges: 501(c)(3) · EIN 13-3972548 · GuideStar Platinum · CME accreditation · partner hospital logos.</div>
+        </div>
+        <div class="sec-module">map-embed</div>
+        <div class="sec-effect"><strong>Effect</strong>Inwood map with branded pin + transit overlay</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- DIFFERENTIATORS -->
+<section style="background: var(--parchment);">
+  <div class="container">
+    <div class="section-eyebrow">05 · Category-First Plays</div>
+    <h2 class="section-title">Five executions no competitor owns.</h2>
+    <p class="section-sub">Each one moves DMA into a category of one in the Dominican-NYC + ethnic-physician space.</p>
+
+    <div class="diff-grid">
+
+      <div class="diff-card">
+        <span class="badge">Category-First</span>
+        <h3 style="margin-top: 16px;">"Dr. Asistente" Bilingual AI Voice Agent</h3>
+        <p>24/7 voice triage in DR-Spanish dialect. Click-to-call from any page; warm-transfer to a DMA volunteer. Twilio phone line gives DMA a dedicated published number.</p>
+      </div>
+
+      <div class="diff-card">
+        <span class="badge">SEO Magnet</span>
+        <h3 style="margin-top: 16px;">Find a Dominican Doctor · Insurance + Language</h3>
+        <p>Filterable directory: Spanish fluency, insurance accepted (MetroPlus, Fidelis, Healthfirst), walking distance from a subway stop. Free for patients, opt-in profile for member physicians.</p>
+      </div>
+
+      <div class="diff-card">
+        <span class="badge">Member Loyalty</span>
+        <h3 style="margin-top: 16px;">Live IMG Board-Prep Cohort Tracker</h3>
+        <p>12-week "DMA Step 1 Cohort" page with public progress dashboard, mentor pairings, end-of-cohort pass-rate published. Wraps UWorld study in DMA community.</p>
+      </div>
+
+      <div class="diff-card">
+        <span class="badge">Emotional Brand</span>
+        <h3 style="margin-top: 16px;">Annual Medical Mission to the Dominican Republic</h3>
+        <p>Mirrors AMHE-NY's flagship Haiti program. Sponsor-a-physician giving form, daily photo/video updates from the field, year-round content + donor pipeline.</p>
+      </div>
+
+      <div class="diff-card">
+        <span class="badge">Trust Compounder</span>
+        <h3 style="margin-top: 16px;">Annual Impact Dashboard · Scroll-Driven</h3>
+        <p>Members served, residencies matched, scholarships awarded, free clinics held, patients seen on missions. Live counters that compound credibility for donors.</p>
+      </div>
+
+      <div class="diff-card">
+        <span class="badge">Native Bilingual</span>
+        <h3 style="margin-top: 16px;">Integrated EN/ES at Same URL</h3>
+        <p>/en/ + /es/ path prefix preserves scroll position. No Google Translate, no separate domain. Voice agent auto-detects language from first utterance.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- VOICE AGENT -->
+<section class="voice-callout">
+  <div class="container">
+    <div class="voice-grid">
+      <div>
+        <div class="eyebrow" style="color: var(--navy);">06 · Phone Line</div>
+        <h2>"<em>Habla con Dr. Asistente.</em>"</h2>
+        <p>A bilingual ElevenLabs AI voice agent on a dedicated Twilio phone line. Knows every DMA program, the doctor directory, monthly events, board prep mentorship, and the membership flow. Routes calls to DMA volunteers when human help is needed.</p>
+      </div>
+      <ul class="voice-features">
+        <li>ElevenLabs ConvAI agent — 2,800-character bilingual prompt</li>
+        <li>Knowledge base: programs, members, FAQs, hours, insurance accepted</li>
+        <li>Auto-detects EN/ES from first utterance — switches mid-call</li>
+        <li>Built-in tools: end_call, language_detection, RAG over knowledge base</li>
+        <li>Twilio phone number in 646 area code (matches existing DMA line)</li>
+        <li>Guardrails: focus, prompt-injection, profanity + harassment filters</li>
+        <li>Web widget on every page · floating bottom-right · brand-styled</li>
+        <li>Conversation analytics for ongoing optimization</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section>
+  <div class="container">
+    <div class="section-eyebrow">07 · 11-Phase Build · 10 Days</div>
+    <h2 class="section-title">From competitive analysis to a live cinematic site.</h2>
+    <p class="section-sub">Multi-agent pipeline runs phases in parallel where possible. You review at each checkpoint.</p>
+
+    <div class="timeline-grid">
+      <div class="phase"><div class="phase-num">00</div><div class="phase-name">Competitive Analysis</div></div>
+      <div class="phase"><div class="phase-num">01</div><div class="phase-name">Brand Identity</div></div>
+      <div class="phase"><div class="phase-num">02</div><div class="phase-name">Hero Concepts</div></div>
+      <div class="phase"><div class="phase-num">03</div><div class="phase-name">Scene Generation</div></div>
+      <div class="phase"><div class="phase-num">04</div><div class="phase-name">Site Build</div></div>
+      <div class="phase"><div class="phase-num">05</div><div class="phase-name">Image Generation</div></div>
+      <div class="phase"><div class="phase-num">06</div><div class="phase-name">SEO + Schema</div></div>
+      <div class="phase"><div class="phase-num">07</div><div class="phase-name">Deploy + GitHub</div></div>
+      <div class="phase"><div class="phase-num">08</div><div class="phase-name">Voice Agent</div></div>
+      <div class="phase"><div class="phase-num">09</div><div class="phase-name">Newsletter</div></div>
+      <div class="phase"><div class="phase-num">10</div><div class="phase-name">Final QA</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TECH STACK -->
+<section class="tech-stack">
+  <div class="container">
+    <div class="section-eyebrow">08 · Technical Approach</div>
+    <h2 class="section-title">Single-file HTML, CDN dependencies, instant deploys.</h2>
+    <p class="section-sub">Vanilla web stack — no build steps, no framework lock-in. The site loads fast, deploys in seconds, and any volunteer with HTML knowledge can edit content.</p>
+
+    <div class="tech-grid">
+      <div class="tech-pill"><div class="dot"></div><div><span class="label">Markup</span><span class="name">Vanilla HTML5</span></div></div>
+      <div class="tech-pill"><div class="dot"></div><div><span class="label">Animation</span><span class="name">GSAP 3.12.5 + ScrollTrigger</span></div></div>
+      <div class="tech-pill"><div class="dot"></div><div><span class="label">Hero Engine</span><span class="name">Canvas Frame Pull</span></div></div>
+      <div class="tech-pill"><div class="dot"></div><div><span class="label">Video</span><span class="name">Seedance 2.0 · 1080p</span></div></div>
+      <div class="tech-pill"><div class="dot"></div><div><span class="label">Image Gen</span><span class="name">Gemini 3.1 Flash Image</span></div></div>
+      <div class="tech-pill"><div class="dot"></div><div><span class="label">Voice Agent</span><span class="name">ElevenLabs ConvAI</span></div></div>
+      <div class="tech-pill"><div class="dot"></div><div><span class="label">Phone</span><span class="name">Twilio (646 area)</span></div></div>
+      <div class="tech-pill"><div class="dot"></div><div><span class="label">Payments</span><span class="name">Stripe Checkout + Connect</span></div></div>
+      <div class="tech-pill"><div class="dot"></div><div><span class="label">Hosting</span><span class="name">Vercel · Edge CDN</span></div></div>
+      <div class="tech-pill"><div class="dot"></div><div><span class="label">Source</span><span class="name">GitHub auto-deploy</span></div></div>
+      <div class="tech-pill"><div class="dot"></div><div><span class="label">Domain</span><span class="name">dmanewyork.com (existing)</span></div></div>
+      <div class="tech-pill"><div class="dot"></div><div><span class="label">SEO</span><span class="name">OG · Twitter · Schema.org</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="container">
+    <h2>Ready to build the digital flagship of <em>Dominican medicine</em> in NYC?</h2>
+    <p>Approve the direction and we move into Phase 1 — Brand Identity finalization, founder story capture, and physician portrait shotlist. Final site live within 10 days of green light.</p>
+    <a href="#" class="approve-btn">Approve · Begin Phase 1 →</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <p>VioX AI · Cinematic Sites Studio · Build Proposal for the Dominican Medical Association of New York</p>
+    <p class="meta" style="margin-top: 8px;">Confidential — April 21, 2026 · Phase 0 Checkpoint Review</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,282 @@
+{
+  "client": "Dominican Medical Association",
+  "auditDate": "2026-04-21",
+  "auditedBy": "VioX AI / Cinematic Sites Pipeline",
+  "currentSite": {
+    "url": "https://dmanewyork.com/",
+    "status": "Live but stale; functional core, but content is 2-3 years out of date",
+    "techStack": {
+      "platform": "WordPress (inferred from URL slug pattern /conocenos/, /programas/, /eventos/, /galeria/, /noticias/, /frases/ and theme structure)",
+      "cms": "WordPress",
+      "theme": "Generic multipurpose business theme (likely free or low-cost; no custom theme indicators found)",
+      "pageBuilder": "Likely Elementor or default WP block editor (visual layout suggests page-builder origin)",
+      "hosting": "Unknown — no header signals captured",
+      "ssl": "HTTPS active",
+      "framework": "No modern framework signals (no Tailwind, no Bootstrap classes detected)"
+    },
+    "pages": [
+      {"path": "/", "name": "Home", "status": "Live"},
+      {"path": "/conocenos/", "name": "Conócenos (About Us)", "status": "Live, content present"},
+      {"path": "/programas/", "name": "Programas (Programs)", "status": "Live, lists 4 programs"},
+      {"path": "/eventos/", "name": "Eventos (Events)", "status": "Live but only ONE event listed (Nov 2024 gala)"},
+      {"path": "/galeria/", "name": "Galería (Gallery)", "status": "Linked from nav but returned 404 on direct fetch — broken or moved"},
+      {"path": "/noticias/", "name": "Noticias (News)", "status": "Last post Jan 3, 2023 — 28+ months stale"},
+      {"path": "/frases/", "name": "Frases (Quotes) — labeled as 'Search a Doctor' in nav", "status": "BROKEN — nav says 'Buscar Doctor' but page is just inspirational quotes; no doctor directory exists"},
+      {"path": "/about/", "name": "/about/ (English)", "status": "404 — no English version"}
+    ],
+    "lastUpdatedSignals": {
+      "copyrightYear": "Missing year (footer shows '©' with no year)",
+      "latestNewsPost": "January 3, 2023 (Pediatric Abdominal Migraine)",
+      "latestEvent": "November 2024 gala (no specific date)",
+      "stalenessVerdict": "Site has been effectively abandoned for ~16 months on news, ~5 months on events",
+      "placeholderText": "'Texto a agregar' (Spanish for 'text to add') visible in production — placeholder copy never replaced"
+    },
+    "contentQuality": {
+      "depth": "Thin — most pages are 1-2 paragraphs",
+      "writing": "Mixed Spanish/English with inconsistent tone",
+      "completeness": "Multiple sections show placeholder text, broken nav promises (doctor directory)",
+      "differentiation": "Low — reads like a generic medical association template"
+    },
+    "imageQuality": {
+      "quantity": "Approximately 10 images sitewide",
+      "type": "Mix of branded photography (event photos) and stock-feeling banners",
+      "consistency": "Inconsistent crops, sizes, and color treatment",
+      "missingAltText": "Very likely (would need DOM inspection to confirm)",
+      "verdict": "Insufficient for a professional medical association — needs full photo library"
+    },
+    "logo": {
+      "filename": "logo-dma.png",
+      "description": "Logo references 'CARLOS GÓMEZ' text alongside DMA branding (suggests a co-branded or sponsor mark, or an unusual layout); needs visual review and likely a full rebuild in vector"
+    },
+    "colorPalette": {
+      "primary": "Unknown without visual inspection — likely red/white/blue (Dominican flag colors) based on category convention",
+      "documented": "Not codified anywhere on site",
+      "verdict": "No clear brand system in evidence"
+    },
+    "typography": {
+      "fonts": "Default WordPress theme fonts (likely Open Sans or system stack)",
+      "hierarchy": "Weak; H1/H2 inconsistent across pages",
+      "verdict": "Generic, no editorial voice"
+    },
+    "seo": {
+      "titleTag": "Not extractable from text-only fetch — likely default 'Dominican Medical Association' or template default",
+      "metaDescription": "Not detected",
+      "ogTags": "Not detected",
+      "schemaMarkup": "None detected (no Organization, MedicalOrganization, or LocalBusiness schema)",
+      "canonicalUrl": "Not detected",
+      "viewportMeta": "Unknown",
+      "verdict": "SEO foundation is weak to non-existent"
+    },
+    "pageSpeed": {
+      "estimate": "Likely poor on mobile — WordPress + page builder + unoptimized images is a classic slow stack",
+      "actualMeasurement": "Not run — recommend Lighthouse audit pre-launch comparison"
+    },
+    "bilingual": {
+      "primary": "Spanish (dominant)",
+      "secondary": "Some English headings mixed in",
+      "implementation": "Inconsistent — no language switcher; English /about/ returns 404",
+      "verdict": "Bilingual handling is amateur; needs proper i18n with switcher and parallel English content"
+    },
+    "ctas": {
+      "primary": ["Donar (Donate)"],
+      "secondary": ["Leer Más (Read More)", "Login"],
+      "missing": ["Become a Member", "Find a Doctor", "Attend an Event RSVP", "Subscribe to Newsletter", "Volunteer"],
+      "verdict": "Donation is the loudest CTA, but membership and physician-finder CTAs are absent or broken"
+    },
+    "contact": {
+      "address": "5030 Broadway Ave Suite 656, New York, NY 10034",
+      "phone": "(646) 943-1502",
+      "email": "info@dmanewyork.com",
+      "hours": "Monday-Friday, 9:00 AM - 5:00 PM",
+      "contactForm": "Not confirmed — likely absent based on nav"
+    },
+    "doctorDirectory": {
+      "presence": "ADVERTISED but DOES NOT EXIST",
+      "navLabel": "Buscar Doctor (Search a Doctor)",
+      "actualDestination": "/frases/ — a page of inspirational quotes",
+      "severity": "Critical UX failure and trust violation",
+      "membersListed": 0
+    },
+    "donationFlow": {
+      "processor": "Stripe",
+      "productionUrl": "https://donate.stripe.com/fZe6pCcpJaC91u8eUU",
+      "testUrl": "https://donate.stripe.com/test_fZe6pZaDK5iU5eEbII (TEST URL EXPOSED IN PRODUCTION — security/QA concern)",
+      "implementation": "External Stripe-hosted checkout (no on-site flow, no recurring giving, no donation tiers, no campaign-specific landing pages)",
+      "verdict": "Functional minimum — no fundraising sophistication"
+    },
+    "newsBlog": {
+      "lastPost": "January 3, 2023",
+      "totalPostsVisible": "Approximately 2 (Pediatric Abdominal Migraine, School-Based Health Centers)",
+      "freshness": "Severely stale (28+ months)",
+      "verdict": "Blog is effectively dead"
+    },
+    "knownIssues": [
+      "Doctor directory link goes to a quotes page (/frases/)",
+      "Gallery page returns 404 on direct access",
+      "Test Stripe URL exposed in production code",
+      "Placeholder text 'Texto a agregar' visible publicly",
+      "No copyright year",
+      "News content 28+ months stale",
+      "Mixed Spanish/English with no language switcher",
+      "English /about/ page returns 404"
+    ]
+  },
+  "socialPresence": {
+    "instagram": {
+      "handle": "@dmanewyork",
+      "url": "https://www.instagram.com/dmanewyork/",
+      "alternateAccount": "@dominicanmedicalassociation (separate account exists — duplicate identity issue)",
+      "followers": "Could not verify — Instagram blocks unauthenticated scraping; estimated low-engagement based on lack of search visibility",
+      "postFrequency": "Low — handle does not surface in search indexes for any recent activity",
+      "contentStyle": "Unknown without authenticated access",
+      "verdict": "Likely dormant or low-activity; existence of two parallel accounts (@dmanewyork and @dominicanmedicalassociation) signals brand confusion"
+    },
+    "facebook": {
+      "url": "https://www.facebook.com/DMANewYork/",
+      "pageName": "Dominican Medical Association New York Inc",
+      "category": "Nonprofit organization — New York NY",
+      "followersEstimate": "Unverified (Facebook blocks scraping); historical post from 2018 ('XIV Medical Symposium') indicates page is at least 8+ years old",
+      "recentActivity": "Limited — most recent shareable post surfaced in search is years old",
+      "verdict": "Page exists, mostly historical content"
+    },
+    "twitter": {
+      "handle": "@DmaNewyork",
+      "url": "https://x.com/DmaNewyork",
+      "status": "Could not load (X.com returned 402 paywall to unauthenticated fetcher)",
+      "searchVisibility": "Account does not surface in search engines for any recent tweet — indicates either private, dormant, or extremely low activity",
+      "verdict": "Effectively dark"
+    },
+    "youtube": {
+      "presence": "None found in search",
+      "verdict": "No YouTube channel exists — major missed opportunity for medical education content"
+    },
+    "linkedin": {
+      "presence": "No company page found in search",
+      "verdict": "Critical gap — LinkedIn is where physician members live professionally"
+    },
+    "pressMentions": {
+      "columbiaNeurosurgery": "Columbia University Irving Medical Center hosted a DMA-NY medical education program (Surgical management of movement disorders) — credible institutional partnership",
+      "healthNewsDominicanRepublic": "Some peripheral coverage in DR-focused health publications",
+      "guidestar": "GuideStar profile present (transparency signal)",
+      "charityNavigator": "Listed at charitynavigator.org/ein/133972548",
+      "causeIQ": "Profile present with FY2024 financials",
+      "verdict": "Modest institutional credibility; no major mainstream press wins surfaced"
+    }
+  },
+  "brandPerception": {
+    "overallFeel": "Outdated, amateurish, semi-abandoned — looks like a 2015-era WordPress template that lost its caretaker",
+    "professionalism": "Below the bar a NYC medical association should hit; harms trust",
+    "targetAudienceClarity": "Unclear — unsure whether it speaks to (a) Dominican physicians seeking community, (b) the public seeking Dominican doctors, or (c) donors. Tries all three, succeeds at none",
+    "differentiation": "Almost zero visible differentiation from any generic ethnic medical association; cultural identity not visually expressed",
+    "trustSignals": {
+      "present": ["Physical address", "Phone number", "Email", "Stripe (recognizable processor)", "Long history (since 1997)", "GuideStar/CharityNavigator profiles externally"],
+      "missing": ["Board photos and bios", "Member testimonials", "Press mentions", "Annual report", "Audited financials", "501(c)(3) status badge", "Member count", "Years in service prominently displayed", "Certifications/affiliations", "Social proof"]
+    },
+    "culturalIdentity": "Dominican identity is named (Spanish copy, references to DR) but not VISUALLY expressed — no flag colors, no Caribbean visual language, no merengue/bachata cultural cues, no DR landmarks. Feels like a generic medical site that happens to be in Spanish, not a proudly Dominican brand"
+  },
+  "gapAnalysis": {
+    "vsPeerAssociations": {
+      "nhmaComparison": "NHMA (National Hispanic Medical Association at nhmamd.org) has: peer-reviewed journal (JNHMA), career center, leadership development program, government affairs/advocacy, specialty councils, chapter listings, active multi-platform social (LinkedIn/IG/FB/X/YouTube/Bluesky/TikTok), 2026 events calendar. DMA-NY has: stale blog and one gala.",
+      "dmdsnyComparison": "DMDS NY (sibling Dominican med-dental org at dmdsny.com) has: leadership headshots and bios, multiple project tracks (dental missions, symposiums, medical missions), 2025 gala promoted, ticket sales online. DMA-NY is comparatively undermaintained."
+    },
+    "missingFeatures": [
+      "Functional doctor directory (currently broken — links to /frases/)",
+      "Member portal / login that goes somewhere meaningful",
+      "Online membership application and dues payment",
+      "Event ticketing / RSVP system",
+      "Newsletter signup",
+      "CME (Continuing Medical Education) tracking or offerings",
+      "Mentorship program for newly-arrived DR-trained physicians (their stated mission!)",
+      "Resource library for board exam prep (USMLE) — core to mission",
+      "Health resources / patient education library in Spanish",
+      "Press / media kit",
+      "Annual report",
+      "Job board for member physicians",
+      "Chapter / committee structure",
+      "Accessible language switcher (EN/ES toggle)",
+      "Schema.org structured data (MedicalOrganization, NGO)",
+      "Integrated calendar (Google Cal / iCal feed)"
+    ],
+    "datedElements": [
+      "Visual design (looks ~2015)",
+      "Page-builder layout aesthetics",
+      "News dates (Jan 2023 last post)",
+      "Static gallery (no video, no Reels-style content)",
+      "No video content anywhere",
+      "Generic stock-feeling imagery"
+    ],
+    "confusingHardToFind": [
+      "'Buscar Doctor' nav goes to inspirational quotes",
+      "Two Instagram accounts under different handles",
+      "No clear path to becoming a member",
+      "No clear path to volunteer",
+      "Donation flow lacks context (where does the money go?)",
+      "Spanish/English mixing without explanation"
+    ],
+    "mobileExperience": {
+      "estimate": "Likely passable but unpolished — WordPress responsive themes generally work, but image weight and layout shifts likely poor",
+      "verdict": "Needs full mobile-first rebuild"
+    },
+    "memberOnboarding": {
+      "currentFlow": "Effectively non-existent — there is a Login button but no visible registration/application path on the public site",
+      "verdict": "Broken — a medical association with no visible 'how to join' is missing its core function"
+    }
+  },
+  "seoAssessment": {
+    "titleTag": {
+      "quality": "Unknown / likely default; if missing optimization → low",
+      "recommendation": "Need: 'Dominican Medical Association of New York | DMA NYC | Doctors, Education, Community Health'"
+    },
+    "metaDescription": {
+      "presence": "Not detected",
+      "recommendation": "Need 150-160 char description emphasizing: NYC Dominican physicians since 1997, doctor finder, community health, board exam prep"
+    },
+    "headingStructure": {
+      "h1": "'Dominican Medical Association' (acceptable)",
+      "h2s": "Mixed Spanish/English ('PROGRAMAS', 'EVENTOS', 'SEARCH A DOCTOR') — inconsistent",
+      "verdict": "Workable but not optimized"
+    },
+    "imageAltText": {
+      "estimate": "Likely missing or auto-generated by WordPress",
+      "recommendation": "Full alt-text audit and rewrite needed"
+    },
+    "schemaMarkup": {
+      "present": "None detected",
+      "needed": ["Organization", "MedicalOrganization", "NGO", "LocalBusiness (with NAP)", "Event (for gala/symposia)", "Person (for board members)", "Physician (for directory entries)"]
+    },
+    "localSEO": {
+      "napConsistency": "NAP visible on site (5030 Broadway Ave Suite 656, NYC 10034 / 646-943-1502) — but no Google Business Profile signal in search; not verified across citation sites",
+      "verdict": "Significant local SEO opportunity untapped"
+    },
+    "topOrganicKeywordsLikelyRanking": [
+      "dominican medical association new york",
+      "dmanewyork",
+      "asociacion medica dominicana new york",
+      "dma new york (low volume branded)"
+    ],
+    "untappedKeywords": [
+      "doctor dominicano nueva york",
+      "medico dominicano NYC / Bronx / Washington Heights",
+      "spanish speaking doctor manhattan",
+      "USMLE prep dominican physicians",
+      "nyc latino physician network",
+      "salud comunitaria washington heights",
+      "medico hispano que habla espanol nueva york"
+    ]
+  },
+  "topOpportunities": [
+    "Build a functional, searchable doctor directory in Spanish and English — fills the critical broken link and serves the Dominican community looking for culturally-fluent care",
+    "Modernize visual brand with proud Dominican cultural identity (flag-inspired palette done tastefully, Caribbean editorial photography, bilingual typography)",
+    "Launch a working member portal with online application, dues payment, and member-only resources (USMLE prep, mentorship matching, job board) — directly serves stated founding mission",
+    "Reactivate content engine: publish bilingual health education content monthly (target Washington Heights / Bronx Latino health concerns: diabetes, hypertension, maternal health)",
+    "Add proper bilingual i18n with EN/ES language switcher and full parallel content",
+    "Implement local SEO foundation: schema.org markup, Google Business Profile verification, NAP consistency across citation sites",
+    "Launch event ticketing and RSVP for galas, symposia, CME events (currently invitations are by phone — Dr. Roa at 646-232-4980)",
+    "Consolidate Instagram identity (one handle, not two) and build content cadence: physician spotlights, health tips in Spanish, event coverage",
+    "Create a LinkedIn Company Page — physicians live there professionally; current absence is a major credibility gap",
+    "Add a real annual report and transparency page (financials are public via 990 anyway — own the narrative); use to drive donations beyond the current bare Stripe link",
+    "Build a press/media kit and pursue mainstream NYC press (NY1 Noticias, Telemundo 47, El Diario, Listin Diario) to amplify the brand beyond the niche",
+    "Add patient-facing health resource library in Spanish — fills a real gap for Spanish-dominant Washington Heights / Bronx communities and builds organic SEO traffic"
+  ],
+  "verdict": "DMA NYC has a meaningful 28-year mission, real institutional partnerships (Columbia Neurosurgery), credible board, and a $90K operating budget — but its digital presence does NOT match its institutional weight. The current site is a stale, 2015-era WordPress template with a broken doctor directory, 2-year-old news, placeholder text in production, exposed test URLs, no language switcher, generic visual design, and no expressed Dominican cultural identity. Social channels are either dormant or duplicated. There is no LinkedIn presence and no YouTube channel. This is a textbook case for a full cinematic rebuild: the org has the substance, gravitas, and audience to justify a premium digital experience, and the gap between their institutional reality and their digital expression is unusually wide. A modern bilingual site with a real doctor directory, member portal, and proud Dominican-Caribbean visual identity could 5-10x their member acquisition and donations within 12 months. Recommended approach: full Premium Web Studio (13-phase) build with non-profit / association vertical, bilingual i18n, doctor-directory module from cinematic-sites pipeline, Stripe Connect for member dues + tiered donations, and a dedicated content reactivation plan."
+}

@@ -1,0 +1,490 @@
+{
+  "project": "Dominican Medical Association (DMA)",
+  "client_context": {
+    "type": "Non-profit medical association",
+    "location": "Inwood / Washington Heights, NYC",
+    "audience": "Dominican-heritage physicians, healthcare workers, patients, students; mixed EN/ES",
+    "competitive_class": "Cultural-affinity medical association at the intersection of NHMA (Hispanic medical) + Hispanic Federation (cultural civic) + AMA (institutional credibility)"
+  },
+  "analysis_date": "2026-04-21",
+  "method": "Live WebFetch + design system inference. Sites with auth-walls or offline endpoints noted.",
+
+  "competitors": [
+    {
+      "name": "American Medical Association",
+      "url": "https://www.ama-assn.org/",
+      "tier": "Tier 1 — Industry institutional gold standard",
+      "hero_style": "Static editorial article-feature card with photographic hero image. No video, no scroll-reveal. Magazine-style 'lead story' framing.",
+      "color_palette": {
+        "inferred_hex": ["#0066B3 (AMA brand blue)", "#003B5C (deep navy)", "#E5202E (alert red CTA)", "#FFFFFF", "#F5F7FA (gray surface)"],
+        "mood": "Authoritative, clinical, conservative blue",
+        "rationale_for_dma": "Too cold. AMA blue codes 'big establishment' — DMA needs warmth + cultural specificity."
+      },
+      "navigation": "Sticky white bar + persistent mega-menu (Public Health, Practice, Education, Students, Residents, Advocacy, Membership). 'Join or Renew' + 'Sign In' anchored top-right.",
+      "typography": {
+        "display": "Custom sans-serif (likely Source Sans variant), heavy weight for headlines",
+        "body": "Sans-serif system stack, 16-18px",
+        "feel": "Editorial / institutional"
+      },
+      "key_sections": ["Banner promo (UWorld partnership)", "Featured article cards", "Multi-column content grid", "Upcoming events", "Member benefits carousel", "Newsletter signup", "Member testimonials"],
+      "interactions": "Hover states on cards, mega-menu dropdowns, lazy-loaded images. NO scroll-driven animation, NO video, NO micro-interactions worth noting.",
+      "cta_strategy": "Dual conversion path: 'Join or Renew' (acquisition) + 'Sign In to Enjoy AMA Benefits' (retention). Benefit-anchored copy ('save up to $60').",
+      "photography": "Custom professional, real physicians in clinical settings, patient-doctor moments. Diverse but corporate-feeling.",
+      "bilingual_handling": "NONE. English-only. Major gap.",
+      "mobile_quality": 7,
+      "design_score": 7.5,
+      "what_dma_should_steal": "Mega-menu IA depth, member testimonial pattern, magazine-card hero composition.",
+      "what_dma_should_avoid": "Cold corporate blue, dense mega-menus that overwhelm, English-monolingual."
+    },
+
+    {
+      "name": "National Medical Association",
+      "url": "https://www.nationalmedicalassociation.org/",
+      "tier": "Tier 3 — Cautionary baseline",
+      "hero_style": "Revolution Slider carousel with Lorem ipsum placeholder text — site appears partially abandoned or template-default.",
+      "color_palette": {
+        "inferred_hex": ["#1B3A6D (navy)", "#FFFFFF", "#CCCCCC (gray)"],
+        "mood": "Generic corporate template",
+        "rationale_for_dma": "Cautionary tale — looks like a 2014 WordPress template."
+      },
+      "navigation": "Standard sticky navbar with hamburger toggle. Five-item nav (Home, About, Services, Blog, Contact).",
+      "typography": {
+        "display": "Default theme sans-serif",
+        "body": "Default theme sans-serif",
+        "feel": "Generic"
+      },
+      "key_sections": ["Hero carousel", "Feature cards (Real-Time Analytics, Equipment, etc.)", "Services", "Team profiles", "Pricing tiers", "Blog", "Contact form"],
+      "interactions": "Carousel rotation only. No micro-interactions.",
+      "cta_strategy": "Multiple 'Learn More' / 'See Pricing' links — many link to '#' (broken).",
+      "photography": "Generic corporate stock — office settings, generic team photos.",
+      "bilingual_handling": "NONE.",
+      "mobile_quality": 4,
+      "design_score": 4,
+      "what_dma_should_steal": "Nothing.",
+      "what_dma_should_avoid": "Lorem ipsum, broken CTAs, Revolution Slider carousels, generic stock, template aesthetic. This is the bar to clear by 4x."
+    },
+
+    {
+      "name": "National Hispanic Medical Association",
+      "url": "https://www.nhmamd.org/",
+      "tier": "Tier 2 — Direct cultural peer",
+      "hero_style": "Static image carousel rotating between conference, election, membership, and job-board banners. Banner-collage feel.",
+      "color_palette": {
+        "inferred_hex": ["#1F4E8C (NHMA blue)", "#D32027 (accent red)", "#FFFFFF", "#F2F2F2"],
+        "mood": "Healthcare professional + civic-pride red accent",
+        "rationale_for_dma": "Closer to right zone — but still flat blue. DMA can push warmer Caribbean tones."
+      },
+      "navigation": "Sticky header with mega-menu (About, Events, Gov. Affairs, Membership). Member login + search integrated.",
+      "typography": {
+        "display": "Standard sans-serif, no custom face",
+        "body": "Standard sans-serif",
+        "feel": "Functional, not crafted"
+      },
+      "key_sections": ["Mission statement", "JNHMA journal promo", "Donation/Alliance CTA", "Newsletter, CME, events quick-links", "Upcoming events (5 listed)", "Career center"],
+      "interactions": "Carousel rotation, hover states, search toggle. Minimal.",
+      "cta_strategy": "'Be Part of the Movement' (membership) + 'Donate' + 'Read our journal'. Dual member/philanthropic.",
+      "photography": "Custom institutional — conference banners, branded graphics. Light on people-centric imagery.",
+      "bilingual_handling": "NONE — significant accessibility gap given Hispanic mission. DMA OPPORTUNITY.",
+      "mobile_quality": 6,
+      "design_score": 6,
+      "what_dma_should_steal": "Movement-language CTA ('Be Part of the Movement'), JNHMA journal-as-credibility pattern, governmental-affairs prominence.",
+      "what_dma_should_avoid": "Carousel-as-hero, English-only despite Hispanic audience, banner collage approach."
+    },
+
+    {
+      "name": "American Academy of Family Physicians",
+      "url": "https://www.aafp.org/",
+      "tier": "Tier 1 — Membership-org reference",
+      "hero_style": "Static photograph (three women holding heart-shaped sign) with overlay text 'You Belong at the AAFP'.",
+      "color_palette": {
+        "inferred_hex": ["#0073C7 (AAFP blue)", "#003B5C (navy)", "#F26522 (warm orange accent)", "#FFFFFF"],
+        "mood": "Warm-blue institutional with orange humanist accent",
+        "rationale_for_dma": "The orange is the lesson — one warm accent breaks blue monotony."
+      },
+      "navigation": "Sticky persistent header (industry standard for membership orgs).",
+      "typography": {
+        "display": "Sans-serif, bold weights",
+        "body": "Sans-serif standard",
+        "feel": "Approachable institutional"
+      },
+      "key_sections": ["Value-prop banner ('You Belong')", "Doctors Day promo with discount", "Three CME livestream cards", "Three journal showcase cards", "Membership CTA", "CareerLink job board", "Affiliate partnerships"],
+      "interactions": "Standard link/hover behaviors. No scroll-driven animation.",
+      "cta_strategy": "Layered CTAs: membership, CME registration, jobs, donation. Time-limited urgency ('National Doctors Day').",
+      "photography": "Custom professional — real physicians, authenticity over stock.",
+      "bilingual_handling": "NONE.",
+      "mobile_quality": 7,
+      "design_score": 7.5,
+      "what_dma_should_steal": "'You Belong' belonging-language hero (perfect framing for cultural-affinity org), warm orange accent strategy.",
+      "what_dma_should_avoid": "Static-photo hero with no movement."
+    },
+
+    {
+      "name": "American College of Physicians",
+      "url": "https://www.acponline.org/",
+      "tier": "Tier 1 — Institutional credibility benchmark",
+      "hero_style": "Static member-profile testimonial with headshot and quote. 'Voice of a member' framing.",
+      "color_palette": {
+        "inferred_hex": ["#003C71 (ACP deep blue)", "#0079C1 (accent blue)", "#A6192E (red brand accent)", "#FFFFFF", "#5B6770 (gray)"],
+        "mood": "Conservative, authoritative",
+        "rationale_for_dma": "Too academic — DMA can be warmer."
+      },
+      "navigation": "Sticky mega-menu, multi-level dropdowns (Membership, CME & MOC, Meetings, Clinical Info, Practice & Career, Advocacy, Store).",
+      "typography": {
+        "display": "Standard sans-serif",
+        "body": "Sans-serif, accessibility-compliant sizing",
+        "feel": "Academic-medical"
+      },
+      "key_sections": ["Member testimonial hero", "Featured guidance announcements", "Annual Meeting promo", "Mission statement block", "Membership CTAs", "ACP News feed (5)", "Publications (4)", "'Customize Your Experience' personalization"],
+      "interactions": "Mega-menu dropdowns, link states. No notable animation.",
+      "cta_strategy": "Funnel: awareness ('About ACP') → membership ('Join Now') → engagement (CME, dues, MyACP).",
+      "photography": "Institutional headshots only — no lifestyle, no candid clinical.",
+      "bilingual_handling": "NONE.",
+      "mobile_quality": 6,
+      "design_score": 6.5,
+      "what_dma_should_steal": "Member-quote-as-hero pattern (high trust), 'Customize Your Experience' personalization seed.",
+      "what_dma_should_avoid": "Headshot-only photography (cold), heavy-text dense layout."
+    },
+
+    {
+      "name": "National Alliance for Hispanic Health",
+      "url": "https://hispanichealth.org/ (redirects to healthyamericas.org)",
+      "tier": "Tier 2 — Hispanic health peer",
+      "hero_style": "Static photograph: Hispanic grandparents with grandson + 'Best Health for All' overlay. Family-centered visual.",
+      "color_palette": {
+        "inferred_hex": ["#0E76BC (health blue)", "#F47B20 (warm orange)", "#5BB04C (health green)", "#FFFFFF"],
+        "mood": "Warm, family-positive, multi-color",
+        "rationale_for_dma": "Multi-accent system shows what humanizes a health org. DMA can extend with Caribbean palette."
+      },
+      "navigation": "Sticky horizontal with mega-menu dropdowns (Home, About, Info For You, Take Action, Ways To Give, Membership).",
+      "typography": {
+        "display": "Sans-serif, no custom face — Wix-platform default",
+        "body": "Sans-serif",
+        "feel": "Friendly nonprofit"
+      },
+      "key_sections": ["Hero with mission", "About Us with stats ('15 million Hispanics')", "Three pillars (Scientific Discovery, Community Services, Advocacy)", "Dated press releases", "Programs overview", "Mailing list", "Trust badges (Platinum Seal, CFC#)"],
+      "interactions": "Expandable date-press-release content, blur effects on backgrounds. Minimal.",
+      "cta_strategy": "Multi-layer: informational ('Health Resources'), civic ('Register to Vote'), conversion ('Join Now', 'Donate', 'Contact').",
+      "photography": "Professional stock — Hispanic families, doctor-patient moments. Diverse but Wix-stock-feeling.",
+      "bilingual_handling": "Siloed Spanish site at separate domain (nuestrasalud.org). NOT true integrated bilingual — gap to exploit.",
+      "mobile_quality": 7,
+      "design_score": 7,
+      "what_dma_should_steal": "'Best Health for All' tagline structure, family-multigenerational hero photography (essential for Dominican audience), trust badges (Platinum Seal, CFC#), three-pillar mission framing, 'Register to Vote' civic CTA.",
+      "what_dma_should_avoid": "Wix template feel, siloed-domain Spanish (do integrated EN/ES toggle instead), generic stock photography."
+    },
+
+    {
+      "name": "Doximity",
+      "url": "https://www.doximity.com/",
+      "tier": "Tier 1 — Modern healthcare design reference",
+      "hero_style": "Static 'AI assistant prompt' interface as hero — conversational input box with attach + microphone icons. Software-product framing, not org.",
+      "color_palette": {
+        "inferred_hex": ["#1A1A2E (near-black)", "#FFFFFF", "#0066FF (electric blue)", "#F8F9FB (off-white)"],
+        "mood": "Tech-forward, premium SaaS",
+        "rationale_for_dma": "Too cold/tech — but the dark + electric accent shows what 'modern medical' looks like in 2026."
+      },
+      "navigation": "Sticky horizontal, minimal: logo + 4 items (App, Dialer, Scribe, About) + Sign In + 'Get App'.",
+      "typography": {
+        "display": "Sans-serif, large weights — likely Inter or custom",
+        "body": "Sans-serif",
+        "feel": "Modern tech"
+      },
+      "key_sections": ["Auth header", "AI assistant hero prompt", "Network credibility stats", "Feature benefits", "Four clinician testimonials with headshots", "10+ partner hospital logos", "Footer"],
+      "interactions": "Voice/file input affordances, hover states on partner logos.",
+      "cta_strategy": "Dual: 'Get App' (acquisition) + multi-SSO Sign In (Hospital, Apple, Google, Microsoft) — frictionless auth.",
+      "photography": "Custom professional headshots with names + specialties. Authentic.",
+      "bilingual_handling": "NONE.",
+      "mobile_quality": 8,
+      "design_score": 7.5,
+      "what_dma_should_steal": "Real clinicians with name+specialty in testimonials, partner-logo wall pattern, minimal sticky nav (5 items max), modern SaaS-quality typography.",
+      "what_dma_should_avoid": "Tech-product framing for a nonprofit (would feel cold)."
+    },
+
+    {
+      "name": "AMBOSS",
+      "url": "https://www.amboss.com/us",
+      "tier": "Tier 1 — Best-in-class medical design",
+      "hero_style": "Static webp image hero with bold overlay headline 'Cut Through the Noise. Show Up With Confidence.' Cinematic-product framing.",
+      "color_palette": {
+        "inferred_hex": ["#0A1628 (deep navy)", "#FFFFFF", "#00D2C1 (teal accent)", "#F4F6F8 (light surface)"],
+        "mood": "Premium dark medical",
+        "rationale_for_dma": "Best execution of 'modern medical' — dark + bright accent is the formula."
+      },
+      "navigation": "Sticky transparent-on-hero header. Logo left, 3 items (Clinicians, Institutions, AI Features), login + trial right.",
+      "typography": {
+        "display": "Bold sans-serif, large display weights",
+        "body": "Light sans-serif",
+        "feel": "Premium editorial-tech"
+      },
+      "key_sections": ["Hero with CTA", "13+ institutional logo wall (Yale, Harvard affiliates, HCA)", "Three feature columns (QBanks, Reference, Educator Support)", "Mission statement", "AI announcements", "Footer"],
+      "interactions": "Logo carousel rotation, smooth scroll anchors, hover states on CTAs. Modern but understated.",
+      "cta_strategy": "Friction-removal: 'Start Free Trial' / '5 day free trial' (dual placement). Educational secondary: 'Discover AI Mode'.",
+      "photography": "Custom + product UI screenshots. Polished webp/avif modern formats.",
+      "bilingual_handling": "Footer language selector (US/English) — multi-region but no Spanish in US flow.",
+      "mobile_quality": 9,
+      "design_score": 8.5,
+      "what_dma_should_steal": "Transparent-to-solid sticky nav, dark-with-bright-accent palette, institutional logo wall as trust signal, modern image format pipeline (webp/avif), bold-display + light-body typographic contrast, friction-free CTA copy.",
+      "what_dma_should_avoid": "Dark base might feel too 'tech' for nonprofit — DMA should soften with warm accent."
+    },
+
+    {
+      "name": "Alianza Dominicana",
+      "url": "https://alianzadom.org/",
+      "tier": "Tier 3 — Local cultural peer",
+      "hero_style": "UNREACHABLE (ECONNREFUSED at fetch time 2026-04-21). Site appears offline or DNS issue.",
+      "color_palette": {
+        "inferred_hex": ["Inferable from past references: #002D62 (Dominican blue), #CE1126 (Dominican red), #FFFFFF"],
+        "mood": "National-flag direct",
+        "rationale_for_dma": "Direct DR-flag palette signals authenticity but feels obvious — DMA can use as anchor with sophisticated extension."
+      },
+      "navigation": "Unverifiable.",
+      "typography": "Unverifiable.",
+      "key_sections": "Historically: services for Dominican community, education, immigration, health, civic engagement.",
+      "interactions": "Unverifiable.",
+      "cta_strategy": "Historically: donate, volunteer, services-by-language.",
+      "photography": "Historically: community-event photography, real Dominican families.",
+      "bilingual_handling": "Historically integrated EN/ES.",
+      "mobile_quality": 0,
+      "design_score": 0,
+      "note": "Site offline at time of analysis; opportunity for DMA to be the digital flagship of Dominican-NYC institutions.",
+      "what_dma_should_steal": "Direct cultural authenticity, community-event-driven imagery.",
+      "what_dma_should_avoid": "Outdated infrastructure, downtime — DMA must be reliably live."
+    },
+
+    {
+      "name": "Hispanic Federation",
+      "url": "https://www.hispanicfederation.org/",
+      "tier": "Tier 1 — Cultural-civic gold standard",
+      "hero_style": "Static carousel slider with featured items (Annual Gala 2026 leads, with YouTube video thumbnail). Magazine-civic feel.",
+      "color_palette": {
+        "inferred_hex": ["#0C2340 (deep navy)", "#E03C31 (Hispanic Federation red)", "#F7B500 (gold/yellow accent)", "#FFFFFF", "#1F1F1F (text)"],
+        "mood": "Civic-cultural confidence — pan-Hispanic flag-adjacent",
+        "rationale_for_dma": "Closest reference for DMA tone — civic + cultural + warm. DMA can adapt to Dominican specificity."
+      },
+      "navigation": "Sticky header with mega-menu (About, Our Work, Nonprofit Network, Policy & Advocacy, Events, News, Donate). Español toggle present.",
+      "typography": {
+        "display": "Sans-serif, bold civic feel",
+        "body": "Sans-serif accessible",
+        "feel": "Civic-editorial"
+      },
+      "key_sections": ["Annual Gala feature", "'We are America, America is Us!' mission", "Puerto Rico coffee co-op story", "NYC voter polling data", "Nonprofit advocacy CTA", "LA Ayuda wildfire fund", "Immigrant family defense", "NC health hotline", "10-section 'Areas of Focus' grid", "Donation + newsletter", "Latest news carousel"],
+      "interactions": "Carousel slide nav, lazy-loaded SVG/webp, expandable mega-menu, donation modal.",
+      "cta_strategy": "Hierarchical funnel — 'Donate now' (3+ placements), 'Learn More' (storytelling), 'Contact your Member of Congress' (advocacy), newsletter.",
+      "photography": "Custom authentic — gala events, community moments, immigrant families. Culturally specific.",
+      "bilingual_handling": "Real Español toggle (/es/ subdirectory). Selective bilingual content (newsletter '¡Escucha Esto!' + Spanish-language stories highlighted). Best-in-class.",
+      "mobile_quality": 8,
+      "design_score": 7.5,
+      "what_dma_should_steal": "EVERYTHING applicable: integrated /es/ Spanish toggle, '¡Escucha Esto!' bilingual newsletter pattern, multi-story carousel, civic-cultural tone, advocacy-CTA prominence ('Contact your Member of Congress'), 10-section areas-of-focus grid, story-driven donation strategy, gala-as-hero feature.",
+      "what_dma_should_avoid": "Carousel slider as primary hero (move to scroll-driven story stack)."
+    }
+  ],
+
+  "category_synthesis": {
+    "what_the_category_lacks": [
+      "Cinematic motion — no competitor uses video hero or scroll-driven animation",
+      "True integrated bilingual UI (Hispanic Federation is the only one doing it well; NHMA, Hispanic Health both fail despite Hispanic mission)",
+      "Modern typography systems (most use platform defaults — no custom face pairing)",
+      "Warm, culturally-specific palettes (everyone defaults to flat institutional blue)",
+      "Multi-generational, candid, place-based photography (most use stock or institutional headshots)",
+      "Doctor-as-storyteller content (member quotes exist but feel transactional)",
+      "Mobile-first design polish (most score 6-7, only AMBOSS hits 9)"
+    ],
+    "what_the_category_does_well": [
+      "Trust signals: trust badges (Platinum Seal, CFC#), institutional logo walls, member testimonials",
+      "Membership funnel mechanics — clear Join/Renew/Sign In affordances",
+      "Multi-CTA architectures (Donate + Membership + CME + Advocacy)",
+      "Mega-menu IA depth for complex membership orgs",
+      "Civic-engagement CTAs (Hispanic Federation: 'Contact your Member of Congress')"
+    ],
+    "the_white_space_for_dma": "There is no premium cinematic Dominican-medical website. The category is universally mid-quality (avg score 6.7/10). DMA can leapfrog by combining AMBOSS-grade motion + Hispanic Federation cultural-civic tone + NHMA medical authority + integrated EN/ES — landing as the first cinematic medical-cultural site in the Dominican-NYC space."
+  },
+
+  "designRecommendations": {
+    "visual_direction_options": [
+      {
+        "vibe": "Editorial Healthcare",
+        "description": "AMBOSS-grade premium dark base with magazine-style typography and editorial photography. Doctor-as-author, journal-quality storytelling.",
+        "best_for": "Positioning DMA as the intellectual leader (journal publishing, CME, scholarship).",
+        "risks": "Can feel cold for community engagement — needs warm accent."
+      },
+      {
+        "vibe": "Caribbean-Modernist Civic",
+        "description": "Warm sand/cream base + deep ocean navy + saffron accent. Caribbean-light photography style. Modernist grid + civic typography. Think 'NYC Public Library meets Dominican Republic Tourism Board' meets a medical journal.",
+        "best_for": "RECOMMENDED — uniquely DMA. Differentiates from every blue-on-white competitor while staying medically credible.",
+        "risks": "Requires custom photography commission to land authentically."
+      },
+      {
+        "vibe": "Trust-Forward Bilingual",
+        "description": "Hispanic Federation-style civic palette (deep navy, brand red, gold accent) with EN/ES toggle as a first-class UI element, not afterthought. Storytelling + advocacy-forward.",
+        "best_for": "If DMA wants to lead with community + advocacy posture before clinical authority.",
+        "risks": "Can feel similar to Hispanic Federation — needs Dominican-specific differentiation."
+      }
+    ],
+
+    "primary_recommendation": "Caribbean-Modernist Civic — it is the only direction where DMA wins on every axis (cultural specificity, medical credibility, modern aesthetic, bilingual integration) and lands in white space no competitor occupies.",
+
+    "color_palette_recommendation": {
+      "primary": "#0B2A4A (deep ocean navy — medical authority, evokes Dominican coastline at dusk)",
+      "secondary": "#C8102E (Dominican-flag red, used sparingly for advocacy CTAs and key emphasis)",
+      "accent": "#E8A04C (saffron / Dominican golden hour — warmth, optimism, used for hover states and highlights)",
+      "neutral_light": "#F5EFE3 (warm cream — sand, parchment — replaces sterile #FFFFFF)",
+      "neutral_text": "#1A1A1A (near-black for body)",
+      "neutral_surface": "#FAF6EE (off-cream surface)",
+      "success_accent": "#3F7D5C (palm green for positive states)",
+      "rationale": "Avoids the universal blue-on-white trap. Navy still reads medical/authoritative. Cream base is warmer and more editorial than white. Saffron is the differentiator — no competitor uses warm gold. Red reserves cultural specificity for advocacy moments. The whole palette evokes Caribbean light without being literal flag-colors."
+    },
+
+    "typography_pairing_recommendation": {
+      "display": "Fraunces (variable serif) — for editorial hero headlines and section titles. Has warmth, editorial heft, optical sizes — feels like a medical journal that respects Caribbean-Latin print tradition.",
+      "body": "Inter or Söhne — clean modern sans-serif for body, captions, UI. High legibility at all sizes for medical content density.",
+      "accent_optional": "GT Sectra Display (or Tiempos Headline) for occasional drop-cap moments, pull quotes, doctor-spotlight names. Adds further editorial gravitas.",
+      "rationale": "Serif display + sans body is the formula every premium editorial-medical site (NYT, Atlantic, JAMA web) uses. No competitor in this list does it — they all default to sans-everything. This single decision elevates DMA above the entire field."
+    },
+
+    "hero_animation_concept_direction": {
+      "primary_concept": "Cinematic doctor-portrait scroll reveal",
+      "description": "Hero is a slow-pan video (Seedance 2.0 generation, 1080p, 8-12s loop) of a Dominican-heritage physician in Washington Heights — could be a clinic exterior dawn shot, hands of a doctor with patient, or street-level Inwood medical district. Subtle cinematic color grade (warm shadows, cool highlights matching palette). Headline crossfades over with serif display. As user scrolls, video parallax-shifts and sticky text holds, then transitions to a magazine-style 'three pillars' grid (Members / Community / Advocacy).",
+      "supporting_motion": [
+        "Scroll-driven number counters for impact stats ('1,200+ Dominican physicians serving NYC')",
+        "Hover-reveal on doctor profile cards (subtle color grade shift, name + specialty fade-in)",
+        "Sticky bilingual toggle (EN/ES) with smooth language-swap fade",
+        "Marquee scroll of partner hospital logos (Mt. Sinai, Columbia, NewYork-Presbyterian, etc.)"
+      ],
+      "anti_patterns": [
+        "NO carousel slider as hero (NHMA, Hispanic Federation both do — looks dated)",
+        "NO autoplay audio",
+        "NO scroll-jacking or aggressive parallax",
+        "NO bouncy easing — use smooth easeOutExpo / cubic-bezier(0.16, 1, 0.3, 1)"
+      ]
+    },
+
+    "sections_to_include_competitors_lack": [
+      {
+        "section": "Find a Dominican-Heritage Doctor (NPI-verified)",
+        "why": "No competitor has a culturally-affinity provider directory. Major utility for the patient audience. Pulls NPI registry + DMA member-verified flag.",
+        "implementation": "Searchable directory by specialty / borough / language spoken / insurance accepted."
+      },
+      {
+        "section": "Doctor Spotlights — Long-form Editorial",
+        "why": "No competitor does monthly editorial member features beyond a single quote. AMA testimonials are transactional. Long-form 'Profile in Practice' = trust + recruitment + content moat.",
+        "implementation": "Magazine-style article template, custom photography, share-card OG images."
+      },
+      {
+        "section": "Live Bilingual Health Resources Library (categorized)",
+        "why": "Hispanic Health silos Spanish to a separate domain. No competitor has truly integrated EN/ES resources at the article level.",
+        "implementation": "Every resource has EN/ES versions linked on the same URL with a toggle that preserves scroll position."
+      },
+      {
+        "section": "Community Health Calendar (Inwood/WaHi specific)",
+        "why": "Hyper-local geo specificity is a moat. No national competitor can match neighborhood event density.",
+        "implementation": "Embedded calendar with map view, free clinic schedules, screening events."
+      },
+      {
+        "section": "Advocacy Action Center (NYC + Federal)",
+        "why": "Hispanic Federation does this well at federal level only. DMA can layer NYC-specific medical advocacy (Medicaid expansion, language-access laws, immigration health).",
+        "implementation": "One-click Member of Congress + NYC Council contact, with pre-filled bilingual letter templates."
+      },
+      {
+        "section": "AI Voice Agent (Dr. Asistente / Dr. Assistant)",
+        "why": "Cinematic Sites pipeline includes voice agent. NO medical association has a bilingual AI voice agent for member intake or patient resource navigation.",
+        "implementation": "Floating CTA bottom-right; opens voice modal that handles EN/ES, routes to: become member, find doctor, get resource, donate, ask about events."
+      },
+      {
+        "section": "Annual Impact Report (interactive)",
+        "why": "Most competitors hide their annual report as PDF. AMBOSS-style scroll-driven data viz makes impact visible.",
+        "implementation": "Scroll-triggered chart reveals, annual scholarships funded, free clinics held, members served."
+      }
+    ],
+
+    "bilingual_en_es_toggle_strategy": {
+      "principle": "Spanish is co-equal, not afterthought. EVERY page has both versions at the same URL with a query param or path prefix.",
+      "implementation_pattern": [
+        "Use /en/ and /es/ path prefixes (Hispanic Federation pattern), with a sticky EN | ES toggle in the top-right of the nav bar",
+        "Toggle preserves scroll position and route — clicking ES on /en/doctors goes to /es/doctores at same scroll Y",
+        "First-visit detection: read browser locale (navigator.language) and Spanish-IP heuristic; offer one-time language banner ('Ver en Español?') with localStorage memory",
+        "Newsletter has independent EN/ES subscriber lists",
+        "Every doctor-spotlight article is published in both languages with a 'Read in [other language]' link in the article footer",
+        "The AI voice agent auto-detects language from first utterance",
+        "All forms (membership, donate, contact) submit in user's chosen language with backend i18n"
+      ],
+      "what_to_avoid": [
+        "Separate Spanish domain (Hispanic Health does this — bad SEO, fragmented analytics)",
+        "Google Translate widget (looks cheap, mistranslates medical terms)",
+        "Spanish-only certain pages (creates second-class experience)"
+      ]
+    },
+
+    "trust_signals_essential_to_medical_nonprofit": [
+      {
+        "signal": "501(c)(3) status + EIN displayed in footer",
+        "why": "Donor confidence baseline."
+      },
+      {
+        "signal": "Charity Navigator / GuideStar Platinum Seal badges",
+        "why": "Hispanic Health does this — proven donation lift."
+      },
+      {
+        "signal": "Board of Directors page with photos, NPI numbers, hospital affiliations",
+        "why": "Medical credibility — verifiable physicians."
+      },
+      {
+        "signal": "Partner hospital logo wall (Columbia, NewYork-Presbyterian, Mount Sinai, Montefiore, NYU Langone)",
+        "why": "AMBOSS does this with universities — translates directly. Nothing builds NYC medical credibility faster."
+      },
+      {
+        "signal": "Featured-in press logos (NY Times, El Diario, Telemundo, Univision, AM New York)",
+        "why": "Press validation, especially Spanish-language outlets."
+      },
+      {
+        "signal": "NPI-verified Provider Directory badge on each doctor profile",
+        "why": "Differentiates DMA-member doctors from generic listings."
+      },
+      {
+        "signal": "Audited financials / Form 990 link in footer",
+        "why": "Donor due diligence."
+      },
+      {
+        "signal": "CME accreditation logos (ACCME, AMA PRA Category 1)",
+        "why": "Required if DMA offers continuing ed credits."
+      },
+      {
+        "signal": "Real member testimonials with full name + hospital + specialty + photo",
+        "why": "Doximity pattern — anonymous testimonials hurt credibility."
+      },
+      {
+        "signal": "Privacy policy + HIPAA compliance statement (if collecting patient-adjacent data)",
+        "why": "Medical context requires explicit data hygiene."
+      },
+      {
+        "signal": "Total members / years active / scholarships funded / patients served — rolling counters",
+        "why": "Quantitative proof of impact in hero or about section."
+      }
+    ],
+
+    "cta_hierarchy_recommendation": {
+      "primary_cta": "Become a Member (Únete) — top-right of nav, persistent, brand-red button",
+      "secondary_cta": "Donate (Dona) — adjacent to membership, gold-accent button",
+      "tertiary_ctas": [
+        "Find a Doctor (Encuentra un Médico)",
+        "Resources / Recursos",
+        "Events / Eventos"
+      ],
+      "advocacy_moment_cta": "Take Action (Toma Acción) — surfaced on advocacy section in red",
+      "voice_agent_cta": "Floating bottom-right — 'Ask Dr. Asistente / Pregúntale a Dr. Assistant'"
+    },
+
+    "anti_patterns_to_avoid": [
+      "Lorem ipsum or generic stock photography (NMA cautionary tale)",
+      "Hero carousels (NHMA, Hispanic Federation both do — feels 2014)",
+      "English-only despite Hispanic mission (NHMA, Hispanic Health gap)",
+      "Cold corporate blue with no warm accent",
+      "Sans-everything typography (no editorial display face)",
+      "Headshot-only photography with no place / context / candid moments",
+      "Fragmented Spanish on separate domain",
+      "Mega-menus with 30+ items (AMA overwhelm)",
+      "Bouncy / elastic animation easing — keep motion editorial-restrained",
+      "Generic 'Learn More' CTAs — use specific verbs ('Become a Member', 'Sponsor a Scholarship')"
+    ]
+  },
+
+  "summary_one_liner": "The medical-association category averages 6.7/10 with no competitor combining cinematic motion + integrated bilingual + cultural-specific palette + editorial typography — DMA can leapfrog the entire field by executing Caribbean-Modernist Civic with AMBOSS-grade craft."
+}

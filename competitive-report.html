@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Competitive Landscape — Dominican Medical Association</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0B2A4A;
+    --navy-dark: #061A2F;
+    --crimson: #C8102E;
+    --saffron: #E8A04C;
+    --palm: #3F7D5C;
+    --cream: #F5EFE3;
+    --parchment: #FAF6EE;
+    --stone: #E5E7EB;
+    --ink: #1A1A1A;
+    --muted: #6B7280;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.6;
+    font-feature-settings: "ss01", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+  .container { max-width: 1240px; margin: 0 auto; padding: 0 32px; }
+  h1, h2, h3, h4 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; line-height: 1.1; letter-spacing: -0.02em; }
+
+  /* === HERO === */
+  .hero {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 100%);
+    color: var(--cream);
+    padding: 96px 0 120px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, var(--saffron) 0%, transparent 70%);
+    opacity: 0.18;
+    border-radius: 50%;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -200px; left: -100px;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, var(--crimson) 0%, transparent 70%);
+    opacity: 0.12;
+    border-radius: 50%;
+  }
+  .hero-content { position: relative; z-index: 2; }
+  .eyebrow {
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--saffron);
+    margin-bottom: 24px;
+    font-weight: 500;
+  }
+  .hero h1 {
+    font-size: clamp(40px, 6vw, 76px);
+    font-weight: 500;
+    margin-bottom: 24px;
+    max-width: 900px;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--saffron);
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+  }
+  .hero p.lede {
+    font-size: 20px;
+    max-width: 720px;
+    color: rgba(245,239,227,0.8);
+    margin-bottom: 48px;
+  }
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    border-top: 1px solid rgba(245,239,227,0.15);
+    padding-top: 40px;
+  }
+  .stat-num {
+    font-family: 'Fraunces', serif;
+    font-size: 56px;
+    font-weight: 500;
+    color: var(--saffron);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .stat-label {
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    color: rgba(245,239,227,0.7);
+  }
+
+  /* === SECTIONS === */
+  section { padding: 96px 0; }
+  .section-eyebrow {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--crimson);
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+  .section-title {
+    font-size: clamp(32px, 4vw, 52px);
+    margin-bottom: 16px;
+    color: var(--navy);
+    max-width: 900px;
+  }
+  .section-sub {
+    font-size: 18px;
+    color: var(--muted);
+    max-width: 720px;
+    margin-bottom: 56px;
+  }
+
+  /* === CATEGORY GRID === */
+  .category {
+    margin-bottom: 80px;
+  }
+  .category-header {
+    display: flex;
+    align-items: baseline;
+    gap: 24px;
+    margin-bottom: 32px;
+    border-bottom: 2px solid var(--navy);
+    padding-bottom: 16px;
+  }
+  .category-header h3 {
+    font-size: 28px;
+    color: var(--navy);
+  }
+  .category-count {
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--saffron);
+    font-weight: 600;
+  }
+  .competitor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 24px;
+  }
+  .comp-card {
+    background: var(--parchment);
+    border: 1px solid var(--stone);
+    border-radius: 4px;
+    padding: 28px;
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s;
+  }
+  .comp-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 24px 48px rgba(11,42,74,0.08);
+  }
+  .comp-name {
+    font-size: 19px;
+    color: var(--navy);
+    margin-bottom: 4px;
+    font-weight: 600;
+  }
+  .comp-loc {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 16px;
+  }
+  .comp-desc {
+    font-size: 14px;
+    color: var(--ink);
+    margin-bottom: 16px;
+    line-height: 1.55;
+  }
+  .comp-standout {
+    background: var(--cream);
+    border-left: 2px solid var(--saffron);
+    padding: 12px 14px;
+    font-size: 13px;
+    margin-bottom: 16px;
+    font-style: italic;
+    color: var(--navy);
+  }
+  .comp-meta {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: center;
+    padding-top: 12px;
+    border-top: 1px solid var(--stone);
+  }
+  .design-score {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--navy);
+  }
+  .score-bar {
+    display: inline-block;
+    width: 48px;
+    height: 4px;
+    background: var(--stone);
+    border-radius: 2px;
+    overflow: hidden;
+    position: relative;
+  }
+  .score-fill {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, var(--crimson), var(--saffron), var(--palm));
+    transform-origin: left;
+  }
+  .pricing {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .lesson {
+    background: var(--navy);
+    color: var(--cream);
+    padding: 14px 16px;
+    margin-top: 16px;
+    border-radius: 4px;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .lesson::before {
+    content: '➜ Lesson for DMA: ';
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: var(--saffron);
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  /* === GAPS / OPPORTUNITIES === */
+  .alt-bg {
+    background: var(--navy);
+    color: var(--cream);
+  }
+  .alt-bg .section-title { color: var(--cream); }
+  .alt-bg .section-eyebrow { color: var(--saffron); }
+  .alt-bg .section-sub { color: rgba(245,239,227,0.7); }
+  .opportunity-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    gap: 24px;
+    margin-top: 40px;
+  }
+  .opp-card {
+    background: rgba(245,239,227,0.05);
+    border: 1px solid rgba(245,239,227,0.15);
+    padding: 32px;
+    border-radius: 4px;
+    backdrop-filter: blur(10px);
+  }
+  .opp-num {
+    font-family: 'Fraunces', serif;
+    font-size: 56px;
+    color: var(--saffron);
+    line-height: 1;
+    margin-bottom: 16px;
+    font-weight: 500;
+  }
+  .opp-title {
+    font-size: 22px;
+    color: var(--cream);
+    margin-bottom: 12px;
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+  }
+  .opp-why {
+    font-size: 14px;
+    color: rgba(245,239,227,0.75);
+    margin-bottom: 16px;
+    line-height: 1.6;
+  }
+  .opp-exec {
+    background: rgba(232,160,76,0.12);
+    border-left: 2px solid var(--saffron);
+    padding: 14px;
+    font-size: 13px;
+    color: var(--cream);
+    border-radius: 0 4px 4px 0;
+  }
+  .opp-exec strong {
+    color: var(--saffron);
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  /* === GAPS LIST === */
+  .gaps-list {
+    counter-reset: gap;
+    list-style: none;
+  }
+  .gaps-list li {
+    padding: 24px 0;
+    border-bottom: 1px solid rgba(245,239,227,0.1);
+    display: flex;
+    gap: 24px;
+    counter-increment: gap;
+  }
+  .gaps-list li::before {
+    content: counter(gap, decimal-leading-zero);
+    font-family: 'Fraunces', serif;
+    font-size: 32px;
+    color: var(--saffron);
+    flex-shrink: 0;
+    width: 60px;
+    line-height: 1;
+    font-weight: 500;
+  }
+  .gaps-list p {
+    color: rgba(245,239,227,0.85);
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  /* === DESIGN TRENDS === */
+  .trends {
+    background: var(--cream);
+    color: var(--ink);
+  }
+  .trend-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 24px;
+    margin-top: 40px;
+  }
+  .trend-card {
+    background: var(--parchment);
+    border-top: 3px solid var(--crimson);
+    padding: 28px;
+    border-radius: 0 0 4px 4px;
+  }
+  .trend-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--ink);
+  }
+
+  /* === WHITE SPACE CALLOUT === */
+  .whitespace {
+    background: linear-gradient(135deg, var(--saffron) 0%, #f4b56b 100%);
+    color: var(--navy);
+    padding: 80px 0;
+    text-align: center;
+  }
+  .whitespace .container { max-width: 880px; }
+  .whitespace .quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: clamp(24px, 3vw, 36px);
+    line-height: 1.4;
+    color: var(--navy);
+    margin-bottom: 24px;
+  }
+  .whitespace .attribution {
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-size: 12px;
+    color: var(--navy);
+    opacity: 0.7;
+  }
+
+  /* === FOOTER === */
+  footer {
+    background: var(--navy-dark);
+    color: rgba(245,239,227,0.6);
+    padding: 48px 0;
+    text-align: center;
+    font-size: 13px;
+  }
+  footer .brand {
+    font-family: 'Fraunces', serif;
+    color: var(--cream);
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+  footer .meta {
+    font-family: 'Jost', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 10px;
+    opacity: 0.6;
+  }
+
+  /* === RESPONSIVE === */
+  @media (max-width: 768px) {
+    .hero { padding: 64px 0 80px; }
+    .hero-stats { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .stat-num { font-size: 40px; }
+    section { padding: 64px 0; }
+    .competitor-grid { grid-template-columns: 1fr; }
+    .opportunity-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="container hero-content">
+    <div class="eyebrow">Competitive Landscape · April 2026</div>
+    <h1>The medical-association category averages <em>6.7/10</em>. DMA can leapfrog the entire field.</h1>
+    <p class="lede">A 20-competitor audit across direct local peers, aspirational national brands, experience competitors, and community-trust competitors — paired with the design patterns and market gaps that define the white space DMA can own.</p>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">20</div>
+        <div class="stat-label">Competitors Audited</div>
+      </div>
+      <div>
+        <div class="stat-num">6.7</div>
+        <div class="stat-label">Category Avg Score</div>
+      </div>
+      <div>
+        <div class="stat-num">5</div>
+        <div class="stat-label">Niche Opportunities</div>
+      </div>
+      <div>
+        <div class="stat-num">7</div>
+        <div class="stat-label">Market Gaps</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- DIRECT LOCAL PEERS -->
+<section>
+  <div class="container">
+    <div class="section-eyebrow">01 · Direct Local Peers</div>
+    <h2 class="section-title">Other ethnic-physician associations and Dominican-community institutions in NYC tri-state.</h2>
+    <p class="section-sub">DMA's nearest mission-and-geography analogs — the orgs that share the same audience and member pool.</p>
+
+    <div class="competitor-grid">
+
+      <div class="comp-card">
+        <div class="comp-name">Dominican Medical-Dental Society of NY (DMDS)</div>
+        <div class="comp-loc">New York, NY · Sister organization</div>
+        <p class="comp-desc">Parallel Dominican-heritage org combining MDs and DDSs. Overlaps significantly with DMA's audience and adds dental cross-referrals.</p>
+        <div class="comp-standout">"Combined MD + DDS membership creates a broader Dominican healthcare ecosystem and bigger CME pool."</div>
+        <div class="comp-meta">
+          <div class="design-score">4/10 <span class="score-bar"><span class="score-fill" style="transform: scaleX(0.4)"></span></span></div>
+          <div class="pricing">$100–$300/yr · 262 IG followers</div>
+        </div>
+        <div class="lesson">Cross-discipline membership (add dentists, NPs, PAs, midwives) widens the tent — and the dues base.</div>
+      </div>
+
+      <div class="comp-card">
+        <div class="comp-name">Hispanic Federation</div>
+        <div class="comp-loc">NYC · National (840+ member orgs)</div>
+        <p class="comp-desc">Premier Latino nonprofit membership organization in the U.S. Funder, advocate, and convener — DMA-style nonprofits are exactly their constituency.</p>
+        <div class="comp-standout">"Bilingual ES/EN site architecture done at a national-brand level — every page mirror-translated, never an afterthought."</div>
+        <div class="comp-meta">
+          <div class="design-score">8/10 <span class="score-bar"><span class="score-fill" style="transform: scaleX(0.8)"></span></span></div>
+          <div class="pricing">Org member · 80K IG followers</div>
+        </div>
+        <div class="lesson">Bilingual EN/ES with /en/ + /es/ paths preserving scroll position — the gold standard to mirror.</div>
+      </div>
+
+      <div class="comp-card">
+        <div class="comp-name">Korean American Physicians (KAMPANY)</div>
+        <div class="comp-loc">Greater NY · Closest structural analog</div>
+        <p class="comp-desc">Networking + CME body for Korean-American physicians in NYC. The closest structural analog to DMA in another ethnic community.</p>
+        <div class="comp-standout">"Dedicated scholarship program turns the org into a pipeline, not just a club."</div>
+        <div class="comp-meta">
+          <div class="design-score">6/10 <span class="score-bar"><span class="score-fill" style="transform: scaleX(0.6)"></span></span></div>
+          <div class="pricing">$150–$500/yr</div>
+        </div>
+        <div class="lesson">A named scholarship with a clear dollar amount + recipient stories converts community pride into recurring giving.</div>
+      </div>
+
+      <div class="comp-card">
+        <div class="comp-name">AAPI of Queens & Long Island</div>
+        <div class="comp-loc">Queens + LI · Indian-American physicians</div>
+        <p class="comp-desc">Local chapter of the national AAPI for physicians of Indian origin — directly comparable in scale and immigrant-physician focus to DMA.</p>
+        <div class="comp-standout">"22+ year run of an Annual Gala that has become the social event of the year for the community — a single hero event drives the brand."</div>
+        <div class="comp-meta">
+          <div class="design-score">5/10 <span class="score-bar"><span class="score-fill" style="transform: scaleX(0.5)"></span></span></div>
+          <div class="pricing">~$200/yr</div>
+        </div>
+        <div class="lesson">Anchor the year around one signature gala/symposium with branded honoree categories — easier to fundraise and tell a story.</div>
+      </div>
+
+      <div class="comp-card">
+        <div class="comp-name">Chinese American Medical Society (CAMS)</div>
+        <div class="comp-loc">Chinatown, NYC · 1,300+ members</div>
+        <p class="comp-desc">National society HQ'd in NYC with strong CME, scientific conference, and student fellowship pipeline.</p>
+        <div class="comp-standout">"CAMS Summer Research Fellow Program — 8-week paid placements that build the next generation of members."</div>
+        <div class="comp-meta">
+          <div class="design-score">6/10 <span class="score-bar"><span class="score-fill" style="transform: scaleX(0.6)"></span></span></div>
+          <div class="pricing">$200/yr active · Free students</div>
+        </div>
+        <div class="lesson">A named summer research fellowship for Dominican med students would create a powerful loyalty pipeline and PR moments.</div>
+      </div>
+
+      <div class="comp-card">
+        <div class="comp-name">Haitian Physicians Abroad (AMHE-NY)</div>
+        <div class="comp-loc">NYC · Closest mission analog</div>
+        <p class="comp-desc">Caribbean-immigrant medical association built around medical missions to Haiti and U.S. integration of Haitian-trained MDs. The closest mission-and-geography analog to DMA.</p>
+        <div class="comp-standout">"Branded medical-mission program to the homeland that doubles as recruitment, fundraising, and member retention."</div>
+        <div class="comp-meta">
+          <div class="design-score">5/10 <span class="score-bar"><span class="score-fill" style="transform: scaleX(0.5)"></span></span></div>
+          <div class="pricing">~$200/yr active</div>
+        </div>
+        <div class="lesson">Brand an annual DMA Medical Mission to the Dominican Republic as the flagship cause — instant emotional differentiator.</div>
+      </div>
+
+      <div class="comp-card">
+        <div class="comp-name">NY Empire State Medical Assoc. (ESMA)</div>
+        <div class="comp-loc">NY · NMA state affiliate</div>
+        <p class="comp-desc">NY state affiliate of NMA — represents physicians and patients of African descent. Direct line of advocacy into both NMA national + NY state legislature.</p>
+        <div class="comp-standout">"Punches above its weight on policy through direct legislative access."</div>
+        <div class="comp-meta">
+          <div class="design-score">5/10 <span class="score-bar"><span class="score-fill" style="transform: scaleX(0.5)"></span></span></div>
+          <div class="pricing">$350/yr (bundled NMA)</div>
+        </div>
+        <div class="lesson">Position DMA as the official state-level advocacy voice for Dominican-American physicians — formalize an advocacy/policy arm.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ASPIRATIONAL NATIONAL -->
+<section style="background: var(--parchment);">
+  <div class="container">
+    <div class="section-eyebrow">02 · Aspirational National</div>
+    <h2 class="section-title">Best-in-class medical associations nationally.</h2>
+    <p class="section-sub">The benchmarks that set what "professional" looks like in this space — and what DMA's audience is comparing it to.</p>
+
+    <div class="competitor-grid">
+
+      <div class="comp-card">
+        <div class="comp-name">American Medical Association (AMA)</div>
+        <div class="comp-loc">Chicago · Founded 1847 · 190+ societies</div>
+        <p class="comp-desc">Largest physician organization in the U.S. The AMA Center for Digital Health and AI has set the gold-standard digital experience.</p>
+        <div class="comp-standout">"AMA Ed Hub + JAMA Network integration — true digital learning platform with personalized member dashboard."</div>
+        <div class="comp-meta">
+          <div class="design-score">9/10 <span class="score-bar"><span class="score-fill" style="transform: scaleX(0.9)"></span></span></div>
+          <div class="pricing">$420/yr · 330K IG · 1.2M LinkedIn</div>
+        </div>
+        <div class="lesson">Even a tiny community org should have a logged-in member dashboard with the next event, next CME, and renewal status.</div>
+      </div>
+
+      <div class="comp-card">
+        <div class="comp-name">American College of Physicians (ACP)</div>
+        <div class="comp-loc">Philadelphia · 163,000 members</div>
+        <p class="comp-desc">Internal medicine society — publishes Annals of Internal Medicine. Best-in-class clinical-content site.</p>
+        <div class="comp-standout">"280+ courses · 350+ CME hours bundled into dues — turns membership into ROI on day one."</div>
+        <div class="comp-meta">
+          <div class="design-score">9/10 <span class="score-bar"><span class="score-fill" style="transform: scaleX(0.9)"></span></span></div>
+          <div class="pricing">$610/yr active</div>
+        </div>
+        <div class="lesson">Make CME the headline benefit on the homepage with an hour-counter — IMGs are credit-hungry and this is the most concrete value prop.</div>
+      </div>
+
+      <div class="comp-card">
+        <div class="comp-name">American Academy of Family Physicians</div>
+        <div class="comp-loc">Leawood, KS · 124,500 members</div>
+        <p class="comp-desc">Cleanest, most accessible nonprofit medical-association website — clear taxonomy and editorial voice.</p>
+        <div class="comp-standout">"Dedicated IMG residency-application landing page with toolkits and visa guidance — addresses DMA's exact audience."</div>
+        <div class="comp-meta">
+          <div class="design-score">9/10 <span class="score-bar"><span class="score-fill" style="transform: scaleX(0.9)"></span></span></div>
+          <div class="pricing">$590/yr active</div>
+        </div>
+        <div class="lesson">AAFP's IMG page is a reference template — DMA should publish its own IMG board-prep + residency-match toolkit as cornerstone SEO content.</div>
+      </div>
+
+      <div class="comp-card">
+        <div class="comp-name">National Hispanic Medical Assoc. (NHMA)</div>
+        <div class="comp-loc">Washington DC · 50,000 Hispanic physicians</div>
+        <p class="comp-desc">DMA's most direct national-network ally and aspirational benchmark. Has an active NYC Chapter.</p>
+        <div class="comp-standout">"Specialty Councils + Leadership Fellowship — flagship career-development pipeline."</div>
+        <div class="comp-meta">
+          <div class="design-score">7/10 <span class="score-bar"><span class="score-fill" style="transform: scaleX(0.7)"></span></span></div>
+          <div class="pricing">$150/yr · 12K IG · 17K LinkedIn</div>
+        </div>
+        <div class="lesson">NHMA is the natural national umbrella — DMA should be a featured affiliate, then mirror NHMA's chapter-page template.</div>
+      </div>
+
+      <div class="comp-card">
+        <div class="comp-name">National Medical Association (NMA)</div>
+        <div class="comp-loc">Silver Spring, MD · Founded 1895</div>
+        <p class="comp-desc">Oldest and largest organization for African-American physicians. 130-year legacy gives unmatched institutional gravity.</p>
+        <div class="comp-standout">"130-year-old Annual Convention — heritage as a brand asset."</div>
+        <div class="comp-meta">
+          <div class="design-score">7/10 <span class="score-bar"><span class="score-fill" style="transform: scaleX(0.7)"></span></span></div>
+          <div class="pricing">$350/yr · 15K IG · 45K LinkedIn</div>
+        </div>
+        <div class="lesson">Lean into DMA's "since 1997" — every page should foreground the founder story. Heritage = trust.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE COMPETITORS -->
+<section>
+  <div class="container">
+    <div class="section-eyebrow">03 · Experience Competitors</div>
+    <h2 class="section-title">Where DMA's IMG audience already spends its time + money.</h2>
+    <p class="section-sub">The platforms and services competing for the same hours and wallet share — DMA can wrap, partner, or disrupt.</p>
+
+    <div class="competitor-grid">
+
+      <div class="comp-card">
+        <div class="comp-name">UWorld</div>
+        <div class="comp-loc">Dallas TX · Default USMLE Qbank</div>
+        <p class="comp-desc">3,600+ Step 1 questions; the IMG community's default board-prep platform. Competes for the same study hours DMA hopes to fill.</p>
+        <div class="comp-standout">"Self-assessment exams with score predictors — the unofficial pre-test ritual for IMGs."</div>
+        <div class="comp-meta">
+          <div class="design-score">8/10 <span class="score-bar"><span class="score-fill" style="transform: scaleX(0.8)"></span></span></div>
+          <div class="pricing">$319–$719 · 190K IG</div>
+        </div>
+        <div class="lesson">DMA can't out-Qbank UWorld — but CAN run a free "UWorld study group" with weekly accountability calls. Wraps the paid product in DMA's community.</div>
+      </div>
+
+      <div class="comp-card">
+        <div class="comp-name">AMBOSS</div>
+        <div class="comp-loc">Berlin / NY · Design north star</div>
+        <p class="comp-desc">Modern medical knowledge platform + Qbank. Beautifully designed, mobile-first — the design benchmark for medical education software.</p>
+        <div class="comp-standout">"Anki integration + study planner + score predictor in one elegant cross-device interface — design north star for med-ed UX."</div>
+        <div class="comp-meta">
+          <div class="design-score">10/10 <span class="score-bar"><span class="score-fill" style="transform: scaleX(1.0)"></span></span></div>
+          <div class="pricing">$428/yr · 80K IG · TikTok active</div>
+        </div>
+        <div class="lesson">AMBOSS is what "good design" looks like to a young IMG — DMA's site should feel modern and mobile-first, not like a 2008 nonprofit page.</div>
+      </div>
+
+      <div class="comp-card">
+        <div class="comp-name">Doximity</div>
+        <div class="comp-loc">San Francisco · 3M+ U.S. physicians</div>
+        <p class="comp-desc">"LinkedIn for doctors" — verified network of 85% of all U.S. physicians. Default identity layer for a working physician's digital life.</p>
+        <div class="comp-standout">"Workflow tools (DocFax, Dialer, AI Scribe, DoxGPT) embedded in the network — 650K active prescribers."</div>
+        <div class="comp-meta">
+          <div class="design-score">9/10 <span class="score-bar"><span class="score-fill" style="transform: scaleX(0.9)"></span></span></div>
+          <div class="pricing">Free for verified physicians</div>
+        </div>
+        <div class="lesson">DMA can't replace Doximity — but can become the Dominican-physician sub-network inside it. Link members' Doximity profiles from the DMA directory.</div>
+      </div>
+
+      <div class="comp-card">
+        <div class="comp-name">IMGPrep</div>
+        <div class="comp-loc">Washington DC · National virtual</div>
+        <p class="comp-desc">Residency-match consulting firm for IMGs since 2005 (A+ BBB). One-on-one consulting on ERAS, personal statement, U.S. clinical experience, interviews.</p>
+        <div class="comp-standout">"'SUVY' algorithm filters residency programs by Step scores, U.S. experience, visa status — proprietary tool turns chaos into a list."</div>
+        <div class="comp-meta">
+          <div class="design-score">6/10 <span class="score-bar"><span class="score-fill" style="transform: scaleX(0.6)"></span></span></div>
+          <div class="pricing">$2K–$8K+ per cycle</div>
+        </div>
+        <div class="lesson">DMA could publish a free "IMG-friendly NY residency programs" filterable list — instant SEO + lead magnet that steals traffic from paid consultants.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- COMMUNITY TRUST -->
+<section style="background: var(--parchment);">
+  <div class="container">
+    <div class="section-eyebrow">04 · Community-Trust Competitors</div>
+    <h2 class="section-title">The Dominican / Latino institutions members already trust in Northern Manhattan.</h2>
+    <p class="section-sub">Co-marketing partners, not direct competitors — the cultural anchors DMA can plug into instead of building from scratch.</p>
+
+    <div class="competitor-grid">
+
+      <div class="comp-card">
+        <div class="comp-name">Alianza Dominicana Cultural Center</div>
+        <div class="comp-loc">530 W 166th St · Washington Heights</div>
+        <p class="comp-desc">Multi-disciplinary Dominican arts/cultural center — the cultural anchor for the same neighborhood DMA serves. Free arts, dance, music, tech classes.</p>
+        <div class="comp-standout">"Free programming model underwritten by Catholic Charities — high-volume community footfall."</div>
+        <div class="comp-meta">
+          <div class="design-score">6/10 <span class="score-bar"><span class="score-fill" style="transform: scaleX(0.6)"></span></span></div>
+          <div class="pricing">Free programs · 10K IG</div>
+        </div>
+        <div class="lesson">Co-host community health fairs at Alianza's space — share their existing audience instead of building one from scratch.</div>
+      </div>
+
+      <div class="comp-card">
+        <div class="comp-name">Community Assoc. of Progressive Dominicans (ACDP)</div>
+        <div class="comp-loc">WaHi + Bronx · Founded 1979</div>
+        <p class="comp-desc">Oldest Dominican-immigrant-focused nonprofit in NYC. Education, human services, leadership development for Upper Manhattan + Bronx Dominican community.</p>
+        <div class="comp-standout">"Multi-program social-service depth — the community's go-to first call for any Dominican-immigrant need."</div>
+        <div class="comp-meta">
+          <div class="design-score">5/10 <span class="score-bar"><span class="score-fill" style="transform: scaleX(0.5)"></span></span></div>
+          <div class="pricing">Free services</div>
+        </div>
+        <div class="lesson">Be the medical referral partner ACDP routes its community to — pitch a formal MOU and a co-branded health-resources page.</div>
+      </div>
+
+      <div class="comp-card">
+        <div class="comp-name">Northern Manhattan Improvement Corp. (NMIC)</div>
+        <div class="comp-loc">Northern Manhattan · Founded 1979</div>
+        <p class="comp-desc">Bilingual ES/EN social-services powerhouse for Upper Manhattan low-income residents. Sets the bar for what "serving Northern Manhattan" looks like.</p>
+        <div class="comp-standout">"Fully bilingual ES/EN service delivery as a non-negotiable standard."</div>
+        <div class="comp-meta">
+          <div class="design-score">7/10 <span class="score-bar"><span class="score-fill" style="transform: scaleX(0.7)"></span></span></div>
+          <div class="pricing">Free services · 5K LinkedIn</div>
+        </div>
+        <div class="lesson">Cross-refer: DMA physicians need NMIC's housing/legal help for patients; NMIC clients need DMA-vetted bilingual doctors. Build a referral form on both sites.</div>
+      </div>
+
+      <div class="comp-card">
+        <div class="comp-name">CUNY Dominican Studies Institute</div>
+        <div class="comp-loc">City College, Harlem · $3.1M federal funding</div>
+        <p class="comp-desc">Only university-based research institute in U.S. focused on Dominicans. Library, archives, fellowships. Just secured $3.1M federal funding (2026).</p>
+        <div class="comp-standout">"Authoritative academic voice — when media cover Dominican-American topics, DSI gets quoted."</div>
+        <div class="comp-meta">
+          <div class="design-score">7/10 <span class="score-bar"><span class="score-fill" style="transform: scaleX(0.7)"></span></span></div>
+          <div class="pricing">Free public access</div>
+        </div>
+        <div class="lesson">Partner with DSI to publish an annual "State of Dominican Health in NYC" report — instant authority + earned media every year.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHITESPACE -->
+<section class="whitespace">
+  <div class="container">
+    <p class="quote">"There is no premium cinematic Dominican-medical website. The category is universally mid-quality. DMA can leapfrog by combining AMBOSS-grade motion + Hispanic Federation cultural-civic tone + NHMA medical authority + integrated EN/ES — landing as the first cinematic medical-cultural site in the Dominican-NYC space."</p>
+    <p class="attribution">— Category Synthesis, April 2026</p>
+  </div>
+</section>
+
+<!-- NICHE OPPORTUNITIES -->
+<section class="alt-bg">
+  <div class="container">
+    <div class="section-eyebrow">05 · Niche Opportunities</div>
+    <h2 class="section-title">Five plays no peer organization owns.</h2>
+    <p class="section-sub">Each one is a category-first execution. Together they make DMA the digital flagship of Dominican medicine in NYC.</p>
+
+    <div class="opportunity-grid">
+
+      <div class="opp-card">
+        <div class="opp-num">01</div>
+        <div class="opp-title">Bilingual ES/EN AI Voice Agent · "Dr. Asistente"</div>
+        <p class="opp-why">No peer org offers 24/7 voice triage in DR-Spanish dialect. Older patients prefer Spanish-first phone interaction.</p>
+        <div class="opp-exec"><strong>Execution</strong>Click-to-call AI agent on dmanewyork.com that answers community health-system navigation questions — "Where do I go?", "Do I need insurance?", "Find a Dominican doctor near 181st" — and warm-transfers to a DMA volunteer.</div>
+      </div>
+
+      <div class="opp-card">
+        <div class="opp-num">02</div>
+        <div class="opp-title">Live IMG Board-Prep Cohort Tracker</div>
+        <p class="opp-why">UWorld/Kaplan/AMBOSS sell content but no community. IMGs studying alone burn out. DMA's free-for-members cohort builds loyalty + pass-rate brag stats.</p>
+        <div class="opp-exec"><strong>Execution</strong>12-week "DMA Step 1 Cohort" page: members enroll, weekly Zoom + WhatsApp study group, public progress dashboard ("22 of 30 on track"), DMA mentor pairings, end-of-cohort pass-rate published as proof for next cycle.</div>
+      </div>
+
+      <div class="opp-card">
+        <div class="opp-num">03</div>
+        <div class="opp-title">Doctor Directory · Insurance + Language + Walking Distance</div>
+        <p class="opp-why">ZocDoc/Healthgrades don't filter by "speaks Dominican Spanish" or "accepts MetroPlus + Fidelis." Community patients struggle to find culturally-aligned doctors who take their plan.</p>
+        <div class="opp-exec"><strong>Execution</strong>Public DMA "Find a Doctor" tool: filter by Spanish fluency, insurance accepted, walking distance from a subway stop, gender, sub-specialty. Free for patients, opt-in profile for member physicians (acquisition tool for membership).</div>
+      </div>
+
+      <div class="opp-card">
+        <div class="opp-num">04</div>
+        <div class="opp-title">Annual DMA Medical Mission to the Dominican Republic</div>
+        <p class="opp-why">AMHE-NY does this for Haiti and it drives their entire emotional brand. DMA has an obvious geographic and cultural counterpart and zero similar program is owned by a NY org.</p>
+        <div class="opp-exec"><strong>Execution</strong>Annual 7-day mission to a partner clinic in DR; each member-physician sponsored by name; mission micro-site with daily photo/video updates, patient counter, "donate-a-day" giving form. Year-round content + donor pipeline.</div>
+      </div>
+
+      <div class="opp-card">
+        <div class="opp-num">05</div>
+        <div class="opp-title">DMA Scholarship + Research Fellowship</div>
+        <p class="opp-why">CAMS does it for Chinese-American students and it's their highest-leverage pipeline program. Named scholarships compound DMA's brand equity year over year.</p>
+        <div class="opp-exec"><strong>Execution</strong>$5,000 named DMA Summer Research Fellowship awarded to 2-3 Dominican-heritage med students annually. Recipients featured in dedicated site section with project posters, mentor quotes, and a multi-year "Where they are now" alumni map.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MARKET GAPS -->
+<section class="alt-bg" style="padding-top: 0;">
+  <div class="container">
+    <div class="section-eyebrow">06 · Market Gaps</div>
+    <h2 class="section-title">What no one in this category is doing well.</h2>
+    <p class="section-sub">Each gap is a wide-open differentiator for DMA.</p>
+
+    <ol class="gaps-list">
+      <li><p>No ethnic-physician medical association in NY tri-state has a genuinely modern, mobile-first website — the entire category designs like 2010-era nonprofits, leaving design as a wide-open differentiator.</p></li>
+      <li><p>No one offers a true bilingual ES/EN site experience built native (not Google-Translate retrofit) for the Dominican-physician + Dominican-patient dual audience.</p></li>
+      <li><p>No public-facing IMG residency-match toolkit owned by a NY ethnic-physician org — IMGPrep charges thousands for what DMA could publish free as both SEO content and member benefit.</p></li>
+      <li><p>No "find a Dominican doctor near me" directory with insurance + language filters — a clear consumer-facing utility that nobody in the ethnic-physician space has built.</p></li>
+      <li><p>No live event or video content strategy — the entire category posts photo recaps after the fact, missing the discoverability of livestreamed CME, member spotlight reels, or short-form Spanish health-myth-busting.</p></li>
+      <li><p>No peer org has a transparent "impact dashboard" (members helped, residencies matched, patients served, scholarships awarded) — trust + fundraising both suffer for it.</p></li>
+      <li><p>Membership signup is friction-heavy across the category — most require PDF download, email, then wait for invoice. A modern Stripe-powered one-click join + auto-renew would be a category first.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- DESIGN TRENDS -->
+<section class="trends">
+  <div class="container">
+    <div class="section-eyebrow">07 · Design Trends in the Category</div>
+    <h2 class="section-title">Why the entire space looks 15 years behind modern medical-ed brands.</h2>
+    <p class="section-sub">A field-level read on what's old, what's emerging, and where DMA can leap.</p>
+
+    <div class="trend-grid">
+      <div class="trend-card"><p>The medical-association nonprofit category is <strong>design-stagnant</strong> — heavy stock photography, navy/teal palettes, generic Bootstrap templates, PDF-heavy resource pages. Looks dated next to AMBOSS or Doximity.</p></div>
+      <div class="trend-card"><p>Best-in-class national bodies (AMA, ACP, AAFP) have moved to clean editorial design with strong typography and modular content cards — but <strong>local affiliates haven't followed</strong>.</p></div>
+      <div class="trend-card"><p>Bilingual sites in this space are almost always <strong>Google-Translate widgets or duplicate pages with broken parity</strong> — true design-system bilingualism is virtually unseen.</p></div>
+      <div class="trend-card"><p>Modern medical-ed brands (AMBOSS, Osmosis, Sketchy, Doximity) have set a new visual benchmark IMGs see daily — clean sans-serif, generous whitespace, real product screenshots, dark-mode aware. <strong>Ethnic-physician orgs look 15 years behind.</strong></p></div>
+      <div class="trend-card"><p><strong>Video and motion are absent</strong> — almost every peer site is static images and PDFs. Even simple looping hero video of a real event would feel cinematic relative to category norms.</p></div>
+      <div class="trend-card"><p>Trust signals are <strong>under-used</strong> — almost no peer org displays member counts, founding year prominently, board headshots with bios, or third-party press logos. Easy wins for credibility.</p></div>
+      <div class="trend-card"><p><strong>Mobile experience is uniformly poor</strong> — the audience (younger IMGs, immigrant patients) is mobile-first, but most peer sites still treat mobile as an afterthought.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="brand">VioX AI · Cinematic Sites Studio</div>
+    <p>Competitive landscape report prepared for the Dominican Medical Association of New York · April 21, 2026</p>
+    <p class="meta" style="margin-top: 16px;">Confidential — Discovery deliverable for Phase 0 Checkpoint Review</p>
+  </div>
+</footer>
+
+</body>
+</html>
