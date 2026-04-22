@@ -1,0 +1,12 @@
+{
+  "kb_id": "Gsyxpil2kSHkB5zL2Dnq",
+  "agent_id": "agent_3801kps8gvazew8rrcbhbk7avaye",
+  "agent_name": "Dr. Asistente",
+  "languages": [
+    "es-DO",
+    "en-US"
+  ],
+  "phone_assigned": false,
+  "widget_action_text": "Habla con Dr. Asistente",
+  "first_message_es": "Saludos, soy Dr. Asistente, el concierge de la Asociaci\u00f3n M\u00e9dica Dominicana de Nueva York. \u00bfEn qu\u00e9 te puedo ayudar hoy?"
+}
